@@ -9,31 +9,31 @@
 | Date | Plan |
 |---|---|
 | **Tue 22 Dec** | 🔒 9am meet at SYD, 12pm flight, land KIX 8pm. Take the Nankai line to Namba, then the Yotsubashi Line to Hanazono-cho (about 1 hr). With 9 people and luggage, 3 taxis or a jumbo taxi is about the same per person. Convenience store dinner, then bed. |
-| **Wed 23 Dec** | ✏️ **Minami day.** Kuromon Market for brunch, Den Den Town, Shinsekai (kushikatsu, Tsutenkaku tower, walkable from your stay), then evening in **Dotonbori** for street food and bars at Ura-Namba. |
-| **Thu 24 Dec** | ✏️ **Nara day trip.** Kintetsu from Namba to Kintetsu-Nara (about 40 min): deer park, Todai-ji, Kasuga Taisha. Back by 5pm. Christmas Eve is a couples' night in Japan, so **book dinner ahead** or go to an izakaya. Umeda/Grand Front Christmas lights in the evening. |
-| **Fri 25 Dec** | ✏️ **USJ (optional)** — book tickets and an Express Pass now, as the Christmas period is very busy. **Or:** Osaka Castle in the morning, Umeda Sky Building at sunset, Kitashinchi or Umeda bars. 25 Dec is a normal work day in Japan, so everything is open. |
-| **Sat 26 Dec** | ✏️ **Kobe (or Himeji) day trip.** JR Special Rapid, about 25 min to Sannomiya. Kobe beef lunch, Kitano, Harborland. **Or Himeji Castle**, about 1 hr. Saturday night out in Namba. ⚠️ First confirm you have a bed in Osaka tonight. |
+| **Wed 23 Dec** | ✏️ **Minami.** Lunch at **Hitomukashi** (Namba rice bowl, weekday lunch 11–2, no bookings, so arrive at 11am), then **Amerikamura** thrifting and Dotonbori. Dinner: **Osaka Tonkatsu** (the 5 cm 24-hour sous-vide katsu from the TikTok, Dotonbori). *Kizu Market is closed today.* |
+| **Thu 24 Dec** | ✏️ **Kizu Market breakfast at 7:30am** (Daikokucho, 1 stop or a 15-min walk from your stay; open about 6–11am). Then the **Nara day trip** (Kintetsu, about 40 min). **Book Christmas Eve dinner.** |
+| **Fri 25 Dec** | ✏️ **Kita.** **Onigiri Gorichan** (Nakazakicho, from 7am) and **Nakazakicho cafe hopping**, then Umeda and **Osaka Castle** in the afternoon. Dinner: **Tachi Zushi Maguro Ittetsu** (standing sushi, Kyobashi, 2 min from the station, about ¥2–3k, open until 3am). |
+| **Sat 26 Dec** | ✏️ **USJ** (book tickets and an Express Pass) **or Kobe/Himeji**. Optional second Kizu breakfast (it's open Saturday). Night out in Namba. ⚠️ First confirm you have a bed in Osaka tonight. |
 
 ### Kyoto: Excellence Inn Nishihonganji (5 twin rooms), about 10 min walk to Kyoto Station
 
 | Date | Plan |
 |---|---|
-| **Sun 27 Dec** | Check out and get breakfast, then the **JR Special Rapid from Osaka Station to Kyoto** (about 29 min, about ¥580, *no shinkansen*). Drop bags at the hotel. Afternoon: Nishi & Higashi Hongan-ji (free, next door), then **Gion, Hanamikoji and Pontocho** at dusk. Dinner in Pontocho. |
-| **Mon 28 Dec** | ✏️ **East side.** **Fushimi Inari at 7am** (JR Nara Line, 5 min from Kyoto Stn, before the crowds). Then the bus to **Kiyomizu-dera**, walking down Sannenzaka/Ninenzaka, Yasaka Shrine, and **Nishiki Market** (busy with year-end shopping, closes around 5pm). |
-| **Tue 29 Dec** | ✏️ **West side.** **Arashiyama bamboo grove by 8am** (JR Sagano Line, 15 min), then Tenryu-ji and the monkey park. Afternoon: **Kinkaku-ji** (bus or taxi). Pack for the 30 Dec departure. |
+| **Sun 27 Dec** | Check out, then the **JR Special Rapid from Osaka to Kyoto** (no shinkansen). Hongan-ji temples, Gion and Hanamikoji. **Dinner: Tai Sushi** (Kawaramachi, 5–10pm, 17 counter seats, **cash only**; **phone to book for 9**). |
+| **Mon 28 Dec** | ✏️ **Fushimi Inari at 7am**, then Kiyomizu-dera and Sannenzaka/Ninenzaka. **Lunch: Hikiniku to Come** (Higashiyama, a 10-min walk away). **TableCheck opens bookings 7 days ahead at midnight JST**, so book tonight. Then Yasaka Shrine and Nishiki Market. |
+| **Tue 29 Dec** | ✏️ **Arashiyama by 8am**, Tenryu-ji, the monkey park, then **Kinkaku-ji**. Lunch: **Kyoto Katsugyu** (no bookings, go to the nearest branch). Tacos from the TikTok (place name to be confirmed). Pack. |
 
 ### Tokyo: 30 Dec – 6 Jan (⚠️ confirm the booking includes the night of 5 Jan)
 
 | Date | Plan |
 |---|---|
-| **Wed 30 Dec** | 🔒 7am check out. ⚠️ **Nozomi from Kyoto to Tokyo (about 2h15, reserved seats)**. Check in, then the evening in **Shibuya** (Scramble Crossing, Shibuya Sky at sunset, booked ahead) and **Shinjuku** (Omoide Yokocho, Golden Gai). |
-| **Thu 31 Dec** | ✏️ **Asakusa & Ueno.** Senso-ji, then the **Ameyoko year-end market** (at its busiest on 30–31 Dec). Hot toshikoshi soba at dinner. **Countdown:** **Zojoji temple / Tokyo Tower** (bell ringing at midnight) or hatsumode at Meiji Jingu at midnight (huge crowds). The Shibuya Crossing countdown has been restricted in recent years, so check before going. |
-| **Fri 1 Jan** | ✏️ Sleep in. **Most shops and restaurants are closed**, but convenience stores, chain restaurants and big shrines are open. Meiji Jingu (if you skipped it at midnight), Harajuku and Omotesando. |
-| **Sat 2 Jan** | ✏️ **Imperial Palace New Year Greeting**: the Imperial family appears several times in the morning, it's free, and you queue at Sakuradamon gate. Then **Ginza / Shinjuku fukubukuro (lucky bag) sales** as the department stores reopen. |
+| **Wed 30 Dec** | 🔒 ⚠️ **Nozomi to Tokyo, arriving around midday.** **Lunch: Udon Manda Jiro** (Shinjuku Gyoemmae). **It's lunch only today, then closed 31 Dec – 5 Jan**, so join its web queue from 8am through the link in its Instagram profile. Check in, Shibuya Sky at sunset (book ahead), Shinjuku Omoide Yokocho and Golden Gai. |
+| **Thu 31 Dec** | ✏️ Senso-ji and the **Ameyoko year-end market**. **Dinner: Nikuya no Daidokoro Ueno** (all-you-can-eat wagyu yakiniku from the TikTok, about A$38; book and check New Year's Eve hours). Toshikoshi soba, then the countdown at Zojoji/Tokyo Tower or Meiji Jingu. |
+| **Fri 1 Jan** | ✏️ Sleep in. **Most places are closed.** Meiji Jingu and Harajuku. **Dinner: Kakida Sushi Shinjuku**: all-you-can-eat omakase, about ¥10–15k, **open every day of the year** from 12–11pm, **so book it**. It's the best option on New Year's Day. |
+| **Sat 2 Jan** | ✏️ **Imperial Palace New Year Greeting** (morning), then the fukubukuro sales. **Dinner: Tonkatsu Marushichi** (Monzen-Nakacho, Tozai Line; dine-in 5–8pm, first come first served; check its New Year hours). |
 | **Sun 3 Jan** | ✏️ **Mt Fuji day trip: Kawaguchiko** (highway bus from Shinjuku, about 2h, **book ahead**). Winter has the clearest views of Fuji. Avoid Hakone on 2–3 Jan, because the Hakone Ekiden relay race blocks the roads. |
-| **Mon 4 Jan** | ✏️ **teamLab Planets (Toyosu)** (book ahead), Odaiba, then **Akihabara** in the evening. **Or Kamakura** (Great Buddha, about 1 hr). |
-| **Tue 5 Jan** | ✏️ **Shimokitazawa** thrift shops, Nakameguro, then a last big night out in **Roppongi or Shinjuku**. Pack up. |
-| **Wed 6 Jan** | 🔒 Flight at 10:20pm from **Narita**. Check out, then put bags in station coin lockers or use a baggage service. **Tsukiji Outer Market** breakfast, last shopping (Don Quijote, Uniqlo). **Leave the city by 6:30pm at the latest**: Skyliner from Ueno (about 41 min) or the N'EX. |
+| **Mon 4 Jan** | ✏️ **West Tokyo.** Kichijoji (Inokashira Park; **lunch at Tenka Zushi** conveyor-belt sushi, 2 min from the South Exit, open 11am–9:30pm), then 3 stops on the JR Chuo Line to **Koenji** for thrifting and the izakaya and bar streets at night. |
+| **Tue 5 Jan** | ✏️ **Lunch: SAVOY pizza** (Yutenji, 10-min walk; closed Wed/Thu; book ahead), then Nakameguro and **Shimokitazawa**. Last big night in Shinjuku or Roppongi. |
+| **Wed 6 Jan** | 🔒 Flight at 10:20pm from **Narita**. Bags in coin lockers. **teamLab Planets** (Toyosu, book ahead) and Tsukiji Outer Market. Manda Jiro reopens today if you missed it. **Leave the city by 6:30pm.** |
 
 ## CHINA (13 people; Stephanie, Sakura, Chloe and Christina join in China)
 
