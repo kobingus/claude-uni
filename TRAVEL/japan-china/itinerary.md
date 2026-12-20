@@ -105,7 +105,7 @@ Tip: the "24 hours" is the cooking time, not the opening hours. **12 counter sea
 - Optional 6:30 Kizu breakfast (it opens at 5:30 on Saturdays).
 - 08:00 **Kintetsu Rapid Express, Osaka-Namba → Kintetsu-Nara (~40 min, ¥680)**. Saturday + year-end = coach tours from about 10am, so be early.
 - 08:45 **Todai-ji** (Nov–Mar 8:00–17:00, ¥800) → **Nara Park deer** (crackers ¥200) → **Kasuga Taisha** lantern paths (outer grounds free) → lunch in **Naramachi**.
-- 14:30 head back. **Shinsekai** (Tsutenkaku tower, kushikatsu at Daruma) for dinner. It's 1 stop from home. Then a **night out in Namba/Ura-Namba**.
+- 14:30 head back. 16:30 **Shinsekai** (Tsutenkaku tower, a kushikatsu snack). **18:30 KITAN HIBIKI** steak, Namba (Tabelog 3.50; book; 27 seats; about ¥8–10k). Then a **night out in Namba/Ura-Namba**.
 - *Kobe/Himeji option:* JR Special Rapid to Himeji ~60 min. Himeji Castle ¥1,000 for visitors (❓ non-residents pay a surcharge since 2026; check). Back via Kobe for Kobe beef + the Harborland lights.
 
 ### KYOTO, 9 people. Base: Excellence Inn Nishihonganji (10 min walk to Kyoto Stn)
@@ -179,7 +179,8 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 | Time | Stop | Transit |
 |---|---|---|
 | Morning | Sleep in. Optional first shrine visit somewhere small: **Hanazono Shrine** (Shinjuku, 5-min walk), not Meiji Jingu (millions of visitors over 1–3 Jan) | — |
-| 12:30 | **teamLab Planets** (Toyosu, ¥3,600–4,200, dated timed entry; ⚠️ book a 13:00–13:30 slot; ❓ confirm it's open on 1 Jan). Wear shorts that roll up, because you wade through water | Oedo Line Shinjuku → Tsukishima, then Yurakucho Line → Toyosu (~30 min) |
+| 11:00 | **Ramen Afro Beats** (Tabelog 3.74; **open year-round**; walk-in, 12 seats, so be there at opening) | Marunouchi Line → Shinjuku-gyoemmae |
+| 13:00 | **teamLab Planets** (Toyosu, ¥3,600–4,200, dated timed entry; ⚠️ book a 13:00–13:30 slot; ❓ confirm it's open on 1 Jan). Wear shorts that roll up, because you wade through water | Oedo Line Shinjuku → Tsukishima, then Yurakucho Line → Toyosu (~30 min) |
 | 15:00 | **Yurikamome → Odaiba**: the life-size Gundam (DiverCity), Odaiba Seaside Park beach. **Rainbow Bridge + Tokyo Tower at sunset (~16:38)** from Odaiba Marine Park | Yurikamome ~15 min |
 | 18:30 | **Kakida Sushi, Shinjuku South** (all-you-can-eat omakase, 12–23:00, **open every day of the year**, 140 seats + private rooms). ⚠️ Book for 9. **30 Dec – 3 Jan: 25% service charge + ¥1,000 drink minimum, so budget ¥15–20k each** | Rinkai Line → Osaki → JR Saikyo → Shinjuku (~25 min) |
 
@@ -188,8 +189,8 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 |---|---|---|
 | 07:40 | Optional: **Hakone Ekiden start** in front of the Yomiuri Shimbun building, Otemachi (~8:00). Free, a big atmosphere | Marunouchi Line Shinjuku → Otemachi, 17 min |
 | 09:00 | Queue at the **Imperial Palace Seimon (main gate)** for the **New Year Greeting** (gates opened 9:30 in 2026; first appearance about 10:10). Bag check; no big bags, umbrellas or selfie sticks ❓. Free | Walk 10 min from Otemachi/Nijubashimae |
-| 11:00 | Walk through the Marunouchi brick district → **Tokyo Station Marunouchi side** photo (from the KITTE rooftop garden) | Walk |
-| 12:00–15:00 | **Ginza New Year sales (hatsuuri)**: Mitsukoshi, Matsuya, GINZA SIX, Uniqlo Ginza, Dover Street Market. Lucky bags (fukubukuro) sell out within hours of opening, so if you want one, start at **Shibuya 109 at opening instead (sale 2–11 Jan)** | Walk 15 min / Marunouchi Line 1 stop |
+| 11:30 | **400℃ Pizza Tokyo**, Kagurazaka (Tabelog 4.02; 15 counter seats; **TableCheck opens noon 2 days ahead = 31 Dec**; check @kagurazaka400do on Instagram for New Year hours) → Kagurazaka stone lanes | Tozai Line Otemachi → Iidabashi, 5 min |
+| 14:00–15:15 | **Ginza New Year sales (hatsuuri)**: Mitsukoshi, Matsuya, GINZA SIX, Uniqlo Ginza, Dover Street Market. Lucky bags (fukubukuro) sell out within hours of opening, so if you want one, start at **Shibuya 109 at opening instead (sale 2–11 Jan)** | Walk 15 min / Marunouchi Line 1 stop |
 | 15:15 | **Monzen-Nakacho: Tomioka Hachimangu + Fukagawa Fudo-do** first-shrine-visit crowds, ~100 festival stalls (yatai), drum ceremonies at the Fudo-do | Hibiya Line Ginza → Kayabacho, then Tozai Line 1 stop (~12 min) |
 | 16:45 | **Tonkatsu Marushichi**: only **8 seats**, no bookings, cash/PayPay. Arrive 16:45 and split 5 + 4 (dine-in 17:00–20:00; lunch is takeaway only). ⚠️ ❓ New Year opening unknown, so call or check Tabelog. **Fallback:** Monzen-Nakacho's izakaya streets (one of Tokyo's best old-school drinking areas), and Marushichi on 6 Jan lunch instead | Walk |
 
@@ -212,14 +213,15 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 | Time | Stop | Transit |
 |---|---|---|
 | 09:30 | **Nakameguro**: Meguro River walk, **Starbucks Reserve Roastery** (opens 7:00; quieter before 10) | JR Shinjuku → Ebisu, then Hibiya Line 1 stop (~15 min) |
-| 12:00 | **SAVOY pizza, Yutenji** (closed Wed/Thu; ⚠️ book; ❓ confirm the New Year schedule) | Tokyu Toyoko Line Nakameguro → Yutenji, 3 min, then walk 10 min |
-| 14:00–18:00 | **Shimokitazawa thrifting** (New York Joe Exchange, Flamingo, Mother; Reload and the Bonus Track mini-malls) | Toyoko Line → Shibuya, then Keio Inokashira Line → Shimokitazawa (~15 min) |
-| 19:30+ | **Last big night**: Shinjuku Kabukicho/Golden Gai or Roppongi | Odakyu Line Shimokita → Shinjuku, 8 min |
+| 11:30 | **SAVOY Azabu-Juban** (Tabelog 3.76; 10 seats, so 2 sittings; closed Wed; phone 03-3451-6699) | Taxi ~10 min |
+| 13:00–16:30 | Azabu-Juban shopping street → Roppongi Hills / Tokyo Tower | Walk |
+| 17:30 | **Yakiniku Jumbo Hanare**, Hongo (Tabelog 4.33; ~¥10–15k; 3 private rooms; **very hard to book: phone 03-5689-8705 or the official site now**) | Namboku Line → Todaimae |
+| 20:30+ | **Last big night**: Shinjuku Kabukicho/Golden Gai or Roppongi | Marunouchi Line Hongo-Sanchome → Shinjuku, 15 min |
 
 #### 🔒✏️ Wed 6 Jan: Shinjuku / Akihabara → Narita
 - **Check out**, keep bags at the hotel front desk (or coin lockers at Shinjuku; large lockers ~¥700–900 and fill up).
-- 11:00 **Manda Jiro, reopening day**: join the web queue from 8am. Or, if Marushichi was closed on 2 Jan, go to Monzen-Nakacho for its lunch service ❓.
-- 13:30–16:30 **Akihabara** (electronics, anime, retro games), or last-minute shopping at Shinjuku's Isetan/Bic Camera.
+- 11:00 **Ramen Break Beats**, Yutenji (Tabelog 3.85; **Wed–Sat only**; TableCheck opens **7 days ahead at 9pm JST, i.e. 30 Dec**; ¥500 booking fee).
+- 13:00–16:30 **Shimokitazawa thrifting** (New York Joe Exchange, Flamingo, Mother; Reload and Bonus Track). Manda Jiro (reopens today) is the backup lunch if Break Beats is full.
 - **17:15 collect bags → Narita Express from Shinjuku (~80 min, ~¥3,250)**, or Yamanote to Nippori → **Keisei Skyliner (36 min, ~¥2,580)**. **Arrive at Narita by 19:20** (3 h before the 22:20 flight). 9 people × bags: a JR "N'EX" reserved car is easiest.
 - ⚠️ **Skip Tsukiji Outer Market today**: it's a Wednesday, a possible market closed day (many shops shut ❓).
 

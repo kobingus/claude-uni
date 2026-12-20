@@ -42,8 +42,9 @@ The trip architect, food, logistics, local intel and budget helpers researched s
 3. **Don't take the shinkansen from Osaka to Kyoto (27 Dec).** Take the **JR Special Rapid** from Osaka Station to Kyoto Station: about 29 minutes, about ¥580. That's cheaper than the shinkansen, and no slower once you count getting to Shin-Osaka. Your Kyoto hotel is a 10-minute walk from Kyoto Station.
 4. **Decide about the 5 Jan capsule hotel.** The Payments tab says Tokyo accommodation runs **30 Dec – 6 Jan**, which already covers the night of 5 Jan. If so, drop the capsule. It saves money, and you avoid capsule lockers that can't fit 20–30 kg suitcases (many capsule hotels are also single-gender).
 5. **Tonight at 2am Sydney time:** book Hikiniku to Come (Kyoto, 28 Dec) on TableCheck. Also book USJ for 24 Dec, Christmas Eve dinner for 9 and the Shibuya Sky sunset slot (30 Dec).
-6. **China setup:** Alipay (and/or WeChat Pay) linked to a Visa or Mastercard, a China eSIM that works around the Great Firewall (roaming), and Amap + DiDi + Trip.com installed. Bring **3C-certified power banks**: China doesn't allow power banks without the 3C mark on domestic flights, and you have two.
-7. **Visa:** Australians get **30 days visa-free** in China, now extended to 31 Dec 2028. You're there about 14 days, so you're fine. Check the Chinese Embassy site anyway.
+6. **Top-rated Tabelog picks (3.4+) added.** Book Yakiniku Jumbo Hanare (5 Jan), KITAN HIBIKI (26 Dec) and SAVOY Azabu-Juban (5 Jan) now. Ramen Break Beats opens bookings at 9pm JST on 30 Dec, and 400℃ Pizza at noon JST on 31 Dec. Full list in quick_reference.md.
+7. **China setup:** Alipay (and/or WeChat Pay) linked to a Visa or Mastercard, a China eSIM that works around the Great Firewall (roaming), and Amap + DiDi + Trip.com installed. Bring **3C-certified power banks**: China doesn't allow power banks without the 3C mark on domestic flights, and you have two.
+8. **Visa:** Australians get **30 days visa-free** in China, now extended to 31 Dec 2028. You're there about 14 days, so you're fine. Check the Chinese Embassy site anyway.
 
 ## Other fixes to the sheet
 

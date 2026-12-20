@@ -29,8 +29,15 @@
 | 1 Jan D | [Kakida Sushi Shinjuku](https://tabelog.com/en/tokyo/A1304/A130401/13286035/) (all-you-can-eat omakase) | Shinjuku South Exit | 12–11pm, **open year-round**, book | **¥15–20k from 30 Dec – 3 Jan** (25% service charge + ¥1,000 drink minimum) |
 | 2 Jan D | [Tonkatsu Marushichi](https://tabelog.com/en/tokyo/A1313/A131303/13263014/) | Monzen-Nakacho | **8 seats**, no bookings, cash/PayPay; dine-in 5–8pm | Arrive 16:45, split 5 + 4; New Year hours unknown |
 | 4 Jan L | [Tenka Zushi Kichijoji](https://tabelog.com/en/tokyo/A1320/A132001/13005915/) (conveyor-belt sushi) | Kichijoji South Exit | 11am–9:30pm | Then Koenji at night |
-| 5 Jan L | [SAVOY Mishuku-dori](https://tabelog.com/en/tokyo/A1317/A131701/13024109/) (pizza) | Yutenji | Closed Wed/Thu; book | – |
+| 5 Jan L | [SAVOY Azabu-Juban (Tomato to chiizu)](https://tabelog.com/en/tokyo/A1307/A130702/13155593/) (pizza), **3.76** | Azabu-Juban, 6 min from station | 11:30–2:30, 5:30–10; **closed Wed**; phone 03-3451-6699 | **10 seats**: split into 2 sittings. Replaces SAVOY Yutenji |
+| 26 Dec D | [KITAN HIBIKI](https://tabelog.com/en/osaka/A2701/A270202/27141837/) (steak), **3.50** | Namba, 5 min from station | 12–3, 5–11pm daily; book | 27 seats; dinner about ¥8–10k (lunch ¥1–2k) |
+| 1 Jan L | [Ramen Afro Beats](https://tabelog.com/en/tokyo/A1304/A130402/13282860/) (tori paitan), **3.74** | Shinjuku Gyoemmae, 3 min from station | 11–2:30, 5–9pm, **open year-round**; walk-in only | 12 seats; ¥1–2k. Also a backup for Manda Jiro on 30 Dec |
+| 2 Jan L | [400℃ Pizza Tokyo](https://tabelog.com/en/tokyo/A1309/A130905/13294495/), **4.02** | Kagurazaka, 8 min from Iidabashi | 11:00–18:10; closures posted on Instagram (@kagurazaka400do) | 15 counter seats; **TableCheck opens at noon 2 days ahead (31 Dec)**; about ¥3–4k |
+| 5 Jan D | [Yakiniku Jumbo Hanare](https://tabelog.com/en/tokyo/A1310/A131004/13160962/), **4.33** | Hongo-Sanchome, 4–5 min from station | 5–11pm; book | 25 seats incl. 3 private rooms; about ¥10–15k. **Very hard to book**: phone 03-5689-8705 or the official site now |
+| 6 Jan L | Ramen Break Beats, **3.85** | Yutenji, 13 min walk | **Wed–Sat only**; TableCheck opens **7 days ahead at 9pm JST (30 Dec)**; ¥500 booking fee | – |
 | TBC | Sushi ([corner.inc link](https://www.corner.inc/place/prD9QeNetXfD)) | Tokyo | – | **The site blocks automated access, so send me the name** |
+
+**Not added (rated under 3.4):** Grenier Kitahama 3.39, Nihonbashi Philly 3.29, Oretachi no Curry-ya ~3.32, My Neighbor 3.16.
 
 ## China
 | City | Must-eat | Where / tip |
