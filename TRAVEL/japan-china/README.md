@@ -1,0 +1,45 @@
+# Japan + China Trip: Optimised Plan (22 Dec 2026 – 20 Jan 2027)
+
+The source is the group sheet `jpcnex.xlsx`. All flights and accommodation are treated as **fixed**. The changes below only affect what you can still change: day plans, transfers, passes and timing.
+
+| File | What's in it |
+|---|---|
+| [itinerary.md](itinerary.md) | Day-by-day plan, all 30 days, built around the bookings |
+| [transportation.md](transportation.md) | Every transfer, with the best option and booking deadlines |
+| [accommodation_check.md](accommodation_check.md) | Problems found in the booked stays |
+| [food_guide.md](food_guide.md) | Food to eat in each city |
+| [safety_and_tips.md](safety_and_tips.md) | Weather, scams, apps, payments, power banks |
+| [budget_summary.md](budget_summary.md) | The sheet's empty budget lines filled with estimates |
+| [quick_reference.md](quick_reference.md) | One-page cheat sheet |
+| [sources/bibliography.md](sources/bibliography.md) | Sources |
+
+---
+
+## Do before Tuesday (you fly in 2 days)
+
+1. **Check the night of 26 Dec in Osaka.** The Villa Hanazonocho link checks out on **26 Dec**, but the itinerary has you leaving Osaka on **27 Dec**. Either one night has no bed, or the plan is off by a day. The Payments tab also says "Osaka + Kyoto apartment (25–30 Dec)", which matches neither. Open the actual booking confirmation and check.
+2. **Book Kyoto → Tokyo seats (30 Dec) now.** During the New Year peak, every seat on a Nozomi is reserved, so you can't just turn up without a ticket. Book on SmartEX for all 9 people, and pick **"seat with oversized baggage area"** for any suitcase over 160 cm (length + width + height). Bringing a big case without that seat costs ¥1,000. Fallback: Hikari trains still have unreserved cars.
+3. **Don't take the shinkansen from Osaka to Kyoto (27 Dec).** Take the **JR Special Rapid** from Osaka Station to Kyoto Station: about 29 minutes, about ¥580. That's cheaper than the shinkansen, and no slower once you count getting to Shin-Osaka. Your Kyoto hotel is a 10-minute walk from Kyoto Station.
+4. **Decide about the 5 Jan capsule hotel.** The Payments tab says Tokyo accommodation runs **30 Dec – 6 Jan**, which already covers the night of 5 Jan. If so, drop the capsule. It saves money, and you avoid capsule lockers that can't fit 20–30 kg suitcases (many capsule hotels are also single-gender).
+5. **China setup:** Alipay (and/or WeChat Pay) linked to a Visa or Mastercard, a China eSIM that works around the Great Firewall (roaming), and Amap + DiDi + Trip.com installed. Bring **3C-certified power banks**: China doesn't allow power banks without the 3C mark on domestic flights, and you have two.
+6. **Visa:** Australians get **30 days visa-free** in China, now extended to 31 Dec 2028. You're there about 14 days, so you're fine. Check the Chinese Embassy site anyway.
+
+## Other fixes to the sheet
+
+| Issue | Fix |
+|---|---|
+| Wrong weekdays in the Japan tab from 2 Jan | 2 Jan is a **Sat**, 3 Jan Sun, 4 Jan Mon, 5 Jan Tue, 6 Jan Wed |
+| Wrong weekdays in the China tab | 8 Jan is a **Fri**, 9 Jan Sat, 10 Jan Sun, 12 Jan Tue |
+| Arrival in Shanghai at 1 am on 7 Jan | The metro is closed then. Pre-book DiDi or a van (see transportation.md) |
+| 24-hour spa until the house check-in | Fine, but ask the Shanghai host for early check-in or bag drop. For 13 people, one extra house night may cost about the same as 13 spa entries |
+| Xi'an → Chongqing train (16 Jan) | Tickets go on sale **15 days ahead, around 1 Jan**. Book for all 13 that day on 12306 or Trip.com, with passports |
+| "Tokyo train pass" | **Skip the JR Pass.** Use a Suica or PASMO card on your phone. Add the Tokyo Subway 72h ticket (¥2,000) only for days with lots of subway trips |
+| Payments "WHO OWES WHAT" totals | These only count items with a price filled in (two flights and the Harbin tour), so the $8,274 total is far too low. Fill in Total Price for the accommodation and Chongqing → Sydney rows |
+| Harbin → Xi'an flight | The Budget tab says $361.60 and the Payments tab says $362.00. Pick one |
+
+## How the days are planned
+
+- **Osaka (4 full days):** one day trip to Nara and one optional USJ day. The other days are Osaka itself, with nightlife in Namba, 2 stops from your stay.
+- **Kyoto (2.5 days):** sights grouped by area. Fushimi Inari at dawn, since it's 5 minutes by train from your hotel.
+- **Tokyo (7 days over New Year):** Many places close on 1–3 Jan, so the plan uses New Year events: the Ameyoko year-end market, hatsumode (the first shrine visit of the year), the **2 Jan Imperial Palace New Year Greeting** and the 2 Jan lucky-bag (fukubukuro) sales. Mt Fuji is clearest in winter, so 3 Jan is a Fuji day trip.
+- **China:** Ice & Snow World in Harbin is best at night, so it's your first evening there. In Xi'an, the Terracotta Warriors are on the first full day. Chongqing has 3.5 days, so one is a Wulong Karst day trip.
