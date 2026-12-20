@@ -14,3 +14,18 @@ The group's requirements: 1) close to nightlife, 2) enough rooms, 3) close to ma
 | 16–19 Jan | Chongqing (luxury, not in the sheet yet) | ⚠️ **No link** | **Jiefangbei / Yuzhong district** (walk to Hongyadong) | Metro Lines 1/2/6 | A river-view room is worth the extra cost in Chongqing |
 
 **Gaps to fill in the sheet:** Harbin and Chongqing accommodation links and prices, the Tokyo price, and the Shanghai price. The budget can't be finished without them.
+
+## Picks for the unbooked stays (logistics helper; prices are estimates)
+| City | Pick | Why |
+|---|---|---|
+| Harbin (11–12 Jan) | **Hilton Garden Inn Central Street** | Walk to Central Street; about 5 twins + 1 triple for 13 |
+| | Shangri-La Harbin | River-view family rooms |
+| | Hampton by Hilton | Best value |
+| Chongqing (16–19 Jan) | **Westin Liberation Square** | A few minutes' walk to Jiefangbei and Hongyadong; river-view twins; about ¥1,400 per twin |
+| | InterContinental Raffles City / Ascott | Two-river views; multi-bedroom apartments for big groups |
+
+- **Excellence Inn:** confirmed 0.9 km from Kyoto Station; check-out 10:00.
+- **"Villa Hanazonocho":** several properties use this name, so check which one you booked.
+- **Shanghai house:** the host must register foreign guests with the police within 24 hours. Confirm they will.
+
+Full detail: [research/logistics_planner.md](research/logistics_planner.md)

@@ -13,10 +13,13 @@
 | Wed 20 Jan | Chongqing → Sydney, 9:15pm | Airport 6:15pm |
 
 ## Booking deadlines
-- **Now:** Kyoto → Tokyo Nozomi seats (30 Dec), USJ (if going), Christmas Eve dinner.
-- **Before 30 Dec:** Shibuya Sky, teamLab, Kawaguchiko bus (3 Jan).
+- **Now:** Kyoto → Tokyo Nozomi seats (30 Dec), **USJ for Thu 24 Dec** (+ Express Pass), Christmas Eve dinner for 9, Shibuya Sky sunset slot (30 Dec), travel insurance.
+- **Tonight, 2am Sydney (00:00 JST 21 Dec):** Hikiniku to Come on TableCheck for Mon 28 Dec.
+- **Before 27 Dec:** phone Tai Sushi (075-221-6598) for 9 on Sun 27 Dec. Book Kakida Sushi (1 Jan) and Nikuya no Daidokoro Ueno Koen-mae (31 Dec).
+- **By 29 Dec:** withdraw yen (bank counters close 31 Dec – 3 Jan; 7-Eleven ATMs work 24/7).
+- **Before 30 Dec:** teamLab (1 Jan slot), Fuji Excursion train (3 Jan, Eki-net).
 - **Before 6 Jan:** Pudong 1am pick-up, Ice & Snow World tickets, Alipay and the China eSIM set up.
-- **~1 Jan:** Xi'an → Chongqing G train (sales open 15 days ahead).
+- **2 Jan:** Xi'an → Chongqing G train (sales open 15 days ahead).
 - **Before 13 Jan:** Terracotta Warriors tickets (real-name, passport).
 - **Before 16 Jan:** Wulong day trip.
 

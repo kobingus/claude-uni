@@ -1,5 +1,24 @@
 # Budget Summary (per person, full trip: Japan + China), AUD
 
+> **Updated after the 5-helper check:** about **A$9,400 per person** for the full trip (low A$7,700, high A$12,200), plus an A$500 emergency fund kept aside. China-only: about **A$3,700** without international flights, or **A$5,600** with them. Full breakdown: [research/budget_calculator.md](research/budget_calculator.md).
+>
+> | Change vs the first estimate below | Old → new |
+> |---|---|
+> | Tokyo accommodation (New Year peak, booking late) | 490 → **700** |
+> | Osaka (26 Dec night probably not booked) | 237 → **296** |
+> | Shanghai house (January is low season) | 400 → **240** |
+> | Chongqing luxury (cheap 5★ rates) | 600 → **480** |
+> | Food (Kakida at the New Year rate, Nikuya, Christmas Eve) | 1,240 → **1,522** |
+> | Attractions (USJ dated pricing, Himeji visitor price) | 400 → **553** |
+> | Transport (Xi'an → Chongqing about ¥450, Fuji train) | 526 → **703** |
+> | New lines: nightlife 400, souvenirs 300, laundry/taxes/lockers 80 | 0 → **780** |
+>
+> **Biggest savings:** ask Christina whether the Harbin tour already includes Ice & Snow World and Sun Island (about A$110 each if bought twice). Use a card with no foreign-transaction fee (about A$120 saved). Split DiDi rides. Eat lunch sets instead of dinner. Choose Himeji over USJ (A$60 vs A$265 with Express).
+
+---
+
+## First estimate (kept for reference)
+
 ✅ = actual figure from the sheet · ≈ = estimate (no booking price in the sheet yet)
 
 ## Filling the "Budget Jpn-China" tab

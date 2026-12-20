@@ -1,5 +1,33 @@
 # Safety, Weather & Practical Tips
 
+> The full dated holiday table, crowd tactics, scams, entry rules and phrases are in [research/local_intel.md](research/local_intel.md).
+
+## Holidays and closures that change plans
+| Date | What | What to do |
+|---|---|---|
+| 23 Dec | Kizu Market closed | Minami day instead |
+| 24 Dec | Christmas Eve = couples' date night; restaurants book out | Book dinner for 9 now |
+| 25–31 Dec | USJ peak days | USJ moved to Thu 24 |
+| 28 Dec – 1 Jan | Osaka Castle Main Tower closed | Done on 25 Dec |
+| 26–31 Dec | Nijo Castle (part or all) closed | Dropped |
+| 29 Dec – 3 Jan | Japan's year-end shutdown: government, post, museums, Shinjuku Gyoen, many small restaurants | Phone ahead to small places; use chains and big attractions |
+| 30 Dec | Last day for bank counters (closed 31 Dec – 3 Jan) | Withdraw yen by 29–30 Dec; 7-Eleven ATMs work 24/7 |
+| 31 Dec | No Shibuya countdown; street drinking banned there 6pm–5am | Countdown at Senso-ji, Meiji Jingu or Zojoji |
+| 1 Jan | National holiday, the most-closed day | teamLab + Odaiba + Kakida Sushi |
+| 2 Jan | Imperial Palace New Year Greeting; department store sales start; Hakone Ekiden | East Tokyo loop |
+| 2–3 Jan | Expressway return-traffic peak; Hakone roads closed | Fuji by train on 3 Jan |
+| 31 Dec – 4 Jan | Tsukiji Outer Market mostly closed | Skipped |
+| 15 Jan | Laba Festival (Xi'an temples busy in the morning) | Big Wild Goose Pagoda in the afternoon |
+| 19 Jan | Chongqing school winter break starts | Ciqikou and the zoo early |
+| ~22 Jan | China's Lunar New Year travel rush (projected) | You leave on 20 Jan, just before it |
+
+**China public holidays:** none during 7–20 Jan.
+
+## New entry and flight rules
+- **Japan flights:** since 24 Apr 2026, you can't use or charge power banks in flight on flights to or from Japan; maximum 2 each.
+- **China arrival card:** online and free at s.nia.gov.cn.
+
+
 ## Weather (typical)
 | City | Dates | Temp | Pack |
 |---|---|---|---|
