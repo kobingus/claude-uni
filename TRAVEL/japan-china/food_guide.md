@@ -48,3 +48,63 @@
 | Chongqing | **Hot pot** (order "微辣" = mild if unsure), xiaomian noodles, suanla fen | Locals queue at old-school places; for 13 people, book a private room. Order **鸳鸯锅** (split pot: one spicy side, one mild) |
 
 **Ordering in China:** Most places use a QR code on the table to order through WeChat/Alipay. Use the Google Translate or Alipay camera translate feature.
+
+---
+
+## Top-rated Tabelog spots, matched to each day by proximity (pulled 21 Dec 2026)
+
+How these were picked. Tabelog's rating-sorted list was pulled for every area on each day's route. Spots were dropped if:
+- they cost over ¥15k per person,
+- they're bars, cafés or sweet shops,
+- they're closed on that weekday, or
+- they're already in the plan.
+
+**100** = Tabelog "Hyakumeiten" (Top 100 in its genre). ⚠️ = 30 Dec – 3 Jan, when many places close for New Year, so check Instagram or Google before going.
+
+| Day | Route area | Spot (rating) | Type · cost per person | Where and when it fits | Closed |
+|---|---|---|---|---|---|
+| Wed 23 Dec | Minami | [Hashimoto Ya](https://tabelog.com/en/osaka/A2701/A270201/27107555/) **4.05** | Curry · ¥1–2k lunch | Nagahoribashi, 10 min walk from Amerikamura. Lunch before thrifting | Fri–Sun |
+| | | [Ikareta Noodle Fish Tons](https://tabelog.com/en/osaka/A2701/A270201/27101904/) **3.72** 100 | Tsukemen · ¥1–2k | Edge of Amerikamura (Nishiohashi). Snack stop | – |
+| | | [Yakiniku Pomuru](https://tabelog.com/en/osaka/A2701/A270201/27150694/) **3.73** | Yakiniku · ¥6–8k | Backup dinner if Osaka Tonkatsu's 12 seats are full | – |
+| Fri 25 Dec | Kita loop | [Mugi to Mensuke](https://tabelog.com/en/osaka/A2701/A270101/27104891/) **3.92** 100 | Ramen · ¥2–3k | Nakatsu, 1 stop from Umeda. Lunch after Nakazakicho | Tue |
+| | | [Yoshoku Izumi](https://tabelog.com/en/osaka/A2701/A270101/27118018/) **4.00** | Yoshoku · ¥8–10k dinner | Oebashi, 10 min from Umeda. Christmas dinner option (book) | Mon |
+| | | [Kyoshoran Honten](https://tabelog.com/en/osaka/A2701/A270107/27090232/) **3.91** | Yakiniku · ¥8–10k | Kyobashi, the last stop of the loop | Mon |
+| | | [BOTANI: Curry Umeda](https://tabelog.com/en/osaka/A2701/A270101/27125687/) **3.81** | Curry · ¥1–2k | 69 m from Osaka-Umeda Station. Quick fuel before Umeda Sky | – |
+| Sat 26 Dec | Nara + Shinsekai | [Gen](https://tabelog.com/en/nara/A2901/A290101/29000052/) **4.01** | Soba · ¥2–3k lunch | Near Nara Park. Lunch between Todai-ji and Kasuga | Sun, Mon |
+| | | [Izumo Soba Dandan](https://tabelog.com/en/nara/A2901/A290101/29001366/) **3.72** 100 | Soba · ¥1–2k | Near JR Nara Station. Backup if Gen is full | Mon, Tue |
+| | | [Kitsune](https://tabelog.com/en/nara/A2901/A290101/29012524/) **3.76** | Sukiyaki · ¥4–5k lunch | Naramachi. The splurge lunch option | Wed |
+| | | [Niji no Hotoke](https://tabelog.com/en/osaka/A2701/A270203/27066977/) **3.81** | Curry · ¥1–2k | Tennoji, next to Shinsekai. Late snack before Kitan Hibiki | – |
+| Sun 27 Dec | Kyoto Stn → Kawaramachi | [Ginjo Ramen Kubota](https://tabelog.com/en/kyoto/A2601/A260101/26004660/) **3.73** | Tsukemen · ¥1–2k | Gojo, between Hongan-ji and Nishiki. Lunch | – |
+| | | [Yakiniku Yazawa Kyoto](https://tabelog.com/en/kyoto/A2601/A260201/26028368/) **3.75** | Yakiniku · ¥3–4k lunch | Shijo. Lunch near Nishiki | – |
+| | | [Kyoto Wakuden](https://tabelog.com/en/kyoto/A2601/A260101/26000863/) **3.76** | Kyoto cuisine · ¥4–5k lunch | Inside Kyoto Station (Isetan). Arrival lunch | – |
+| Mon 28 Dec | Fushimi → Kiyomizu → Gion | [Yamamoto Menzou](https://tabelog.com/en/kyoto/A2601/A260301/26002504/) **3.95** | Udon · ¥1–2k lunch | Okazaki, 15 min walk from Gion. Queue early | – |
+| | | [Korisu](https://tabelog.com/en/kyoto/A2601/A260301/26006119/) **3.79** | Yoshoku · ¥4–5k lunch | Kiyomizu-Gojo. Lunch on the walk down from Kiyomizu | Tue |
+| | | [Yassan](https://tabelog.com/en/kyoto/A2601/A260301/26000268/) **4.15** | Beef · ¥10–15k | Gion. Only if Hikiniku to Come falls through (book) | Sun, holidays |
+| Tue 29 Dec | Arashiyama → Kinkaku-ji | [Unagiya Hirokawa](https://tabelog.com/en/kyoto/A2601/A260403/26000921/) **3.71** | Eel · ¥6–8k lunch | 200 m from Arashiyama. Lunch after the bamboo grove (book; famous queue) | Mon |
+| | | [Arashiyama Daizen](https://tabelog.com/en/kyoto/A2601/A260403/26022843/) **3.59** | Sushi · ¥1–2k lunch | Saga. Budget alternative | Thu |
+| | | [Kitchen Papa](https://tabelog.com/en/kyoto/A2601/A260501/26003707/) **3.68** 100 | Hamburg steak · ¥1–2k | Near Kitano-Tenmangu, after Kinkaku-ji | Thu |
+| | | [Ebata](https://tabelog.com/en/kyoto/A2601/A260501/26001035/) **3.70** | Yakiniku · ¥6–8k dinner | Kinkaku-ji area. Last-night dinner in Kyoto | Wed |
+| Wed 30 Dec ⚠️ | Shinjuku-gyoemmae → Shibuya → Shinjuku | [Konjiki Hototogisu](https://tabelog.com/en/tokyo/A1304/A130402/13222172/) **3.77** | Ramen · ¥1–2k | Shinjuku-gyoemmae. Backup if the Manda Jiro queue is too long | Sun, Mon |
+| | | [Sumibi Yaki Yuji](https://tabelog.com/en/tokyo/A1303/A130301/13001794/) **4.16** | Yakiniku/offal · ¥6–8k | Shibuya. Dinner after Shibuya Sky (book) | Sun, holidays |
+| | | [Katsu Pulipo](https://tabelog.com/en/tokyo/A1304/A130401/13264309/) **3.82** | Tonkatsu · ¥4–5k lunch | Kabukicho. Before the Shinjuku night out | – |
+| | | [Spicy Curry Hangetsu](https://tabelog.com/en/tokyo/A1304/A130401/13211678/) **3.79** 100 | Curry · ¥1–2k lunch | Kabukicho | – |
+| Thu 31 Dec ⚠️ | Ueno → Asakusa | [Ponta Honke](https://tabelog.com/en/tokyo/A1311/A131101/13003587/) **3.76** | Tonkatsu (est. 1905) · ¥4–5k lunch | Ueno-Hirokoji. Lunch after Ameyoko | Mon |
+| | | [Shisen Tantanmen Aun](https://tabelog.com/en/tokyo/A1311/A131101/13042564/) **3.74** | Tantanmen · ¥1–2k | Yushima, next to Ueno | Tue |
+| | | [Men Mitsui](https://tabelog.com/en/tokyo/A1311/A131102/13284327/) **3.82** | Ramen · ¥1–2k | Tawaramachi, 5 min from Senso-ji | Sun, Mon |
+| Fri 1 Jan | Toyosu · Odaiba | **No new picks.** Toyosu Market and its sushi counters are closed over New Year | | Keep Afro Beats for lunch | |
+| Sat 2 Jan ⚠️ | Ginza → Monzen-Nakacho | [Watanabe Ryouri-mise](https://tabelog.com/en/tokyo/A1313/A131303/13274535/) **4.22** | Bistro · ¥3–4k lunch | Monzen-Nakacho. Backup if the 400℃ Pizza booking fails | Mon |
+| | | [Ginza Hachigo](https://tabelog.com/en/tokyo/A1301/A130101/13228602/) **3.95** | Ramen · ¥1–2k | Ginza, during the sales | Mon |
+| | | [Tokyo En](https://tabelog.com/en/tokyo/A1301/A130101/13002566/) **3.88** 100 | Yakiniku · ¥8–10k | Higashi-Ginza. Alternative to Marushichi | – |
+| Sun 3 Jan | Kawaguchiko | [Kiji Tei](https://tabelog.com/en/yamanashi/A1903/A190303/19000366/) **3.66** 100 | Hoto noodles · ¥2–3k lunch | 520 m from Kawaguchiko Station. Lunch | Tue, Wed |
+| | | [Hoto Fudo, Higashikoiji](https://tabelog.com/en/yamanashi/A1903/A190303/19004418/) **3.49** | Hoto · ¥1–2k | Big room that suits a group of 9 | – |
+| Mon 4 Jan | Kichijoji → Koenji | [Chinese Sai Yunron](https://tabelog.com/en/tokyo/A1320/A132001/13229797/) **3.74** | Sichuan · ¥1–2k lunch | Kichijoji. Lunch | Wed |
+| | | [Tombo](https://tabelog.com/en/tokyo/A1320/A132001/13212388/) **3.72** | Abura-soba · under ¥1k | Inokashira Park, a walk-through snack | Fri |
+| | | [Whole Spice Curry Seiran](https://tabelog.com/en/tokyo/A1319/A131904/13215450/) **3.78** | Curry · ¥1–2k | Koenji, before the izakaya crawl | Tue, Fri |
+| | | [Tonkotsu Aoto](https://tabelog.com/en/tokyo/A1319/A131904/13297036/) **3.75** 100 | Ramen · ¥1–2k | Higashi-Koenji. Late-night ramen | Tue |
+| Tue 5 Jan | Nakameguro → Azabu-Juban → Roppongi | [megriva](https://tabelog.com/en/tokyo/A1317/A131701/13225445/) **4.30** 100 | Italian · ¥6–8k (dinner) | Nakameguro. Swap in if Jumbo Hanare can't be booked | – |
+| | | [ALDEBARAN](https://tabelog.com/en/tokyo/A1307/A130702/13278678/) **3.95** | Burgers · ¥3–4k | Azabu-Juban. Second lunch group while the other half eats at SAVOY's 10 seats | Mon |
+| | | [Iruka Tokyo Roppongi](https://tabelog.com/en/tokyo/A1307/A130701/13264260/) **3.94** | Ramen · ¥1–2k | Roppongi. Snack near Tokyo Tower | Mon |
+| Wed 6 Jan | Shimokitazawa | [Kyu Yamu Tei](https://tabelog.com/en/tokyo/A1318/A131802/13211142/) **3.80** | Curry · ¥1–2k | Shimokitazawa. Late lunch or snack before Narita | – |
+| | | [Curry no Mise Hachigatsu](https://tabelog.com/en/tokyo/A1318/A131802/13246576/) **3.69** 100 | Curry · under ¥1k lunch | Shimokitazawa | – |
+
+**Skipped on purpose:** the 4.2+ kaiseki and French places (Honko Getsu, Shokudo Ogawa, Higashiyama Yoshihisa, Ji-Cube, Raffinage). They cost ¥20–50k per person, book out months ahead and rarely seat 9. Also Raa Menya Shima (4.07), which is closed on weekends and holidays, so it is very likely shut over 30 Dec – 3 Jan.
