@@ -1,6 +1,6 @@
 # Budget Summary (per person, full trip: Japan + China), AUD
 
-> **Updated after the 5-helper check:** about **A$9,400 per person** for the full trip (low A$7,700, high A$12,200), plus an A$500 emergency fund kept aside. China-only: about **A$3,700** without international flights, or **A$5,600** with them. Full breakdown: [research/budget_calculator.md](research/budget_calculator.md).
+> **Updated after the 5-helper check:** about **A$9,300 per person** for the full trip (A$9,400 before USJ was removed) (low A$7,700, high A$12,200), plus an A$500 emergency fund kept aside. China-only: about **A$3,700** without international flights, or **A$5,600** with them. Full breakdown: [research/budget_calculator.md](research/budget_calculator.md).
 >
 > | Change vs the first estimate below | Old → new |
 > |---|---|
@@ -9,7 +9,7 @@
 > | Shanghai house (January is low season) | 400 → **240** |
 > | Chongqing luxury (cheap 5★ rates) | 600 → **480** |
 > | Food (Kakida at the New Year rate, Nikuya, Christmas Eve) | 1,240 → **1,522** |
-> | Attractions (USJ dated pricing, Himeji visitor price) | 400 → **553** |
+> | Attractions (USJ removed 21 Dec, −A$115) | 400 → **438** |
 > | Transport (Xi'an → Chongqing about ¥450, Fuji train) | 526 → **703** |
 > | New lines: nightlife 400, souvenirs 300, laundry/taxes/lockers 80 | 0 → **780** |
 >
@@ -57,7 +57,7 @@
 |---|---|
 | Food, Japan (15 days × ~A$50) | ≈ 750 |
 | Food, China (14 days × ~A$35) | ≈ 490 |
-| Attractions (USJ, Shibuya Sky, teamLab, Ice & Snow World, Terracotta Warriors, Shanghai Tower, Wulong, etc.) | ≈ 400 |
+| Attractions (Shibuya Sky, teamLab, Ice & Snow World, Terracotta Warriors, Shanghai Tower, Wulong, etc.) | ≈ 400 |
 | **Grand total per person** | **≈ A$8,000** (± A$800 depending on nightlife & shopping) |
 
 People who only do the China leg (Stephanie, Sakura, Chloe, Christina): about **A$3,600** plus their own flight to Shanghai.

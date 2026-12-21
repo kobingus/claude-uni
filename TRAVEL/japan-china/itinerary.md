@@ -5,6 +5,15 @@ The 5 helpers' findings, checked against each other. Full reports are in [resear
 
 **How conflicts between helpers were settled:** Xi'an train sale date → **2 Jan** (logistics). Marushichi → 8 seats, arrive 16:45 (food). Tacos → **27 Dec** (food: the candidates close Mon/Tue). Nanxiang replaced (food: tourist trap). New Year's Eve trains → JR East runs all night on some lines (local intel). Osaka Tonkatsu → not open 24h (food).
 
+## Pacing rules (updated 21 Dec: USJ removed)
+- 🟩 **Cooldown:** at least one 1.5–3 hr rest block every day, timed after early starts (28 Dec), before late nights (31 Dec) and after travel days.
+- 🟦 **Free explore:** 2–3 hrs a day with no fixed stops. Split up and meet at a set time.
+- **Slow mornings:** 23 Dec, 24 Dec, 1 Jan, 4 Jan and 6 Jan.
+- **Early alarms:** only where they beat the crowds (Fushimi Inari 28 Dec, Imperial Palace 2 Jan) or where a booking forces one (Nozomi 30 Dec, Fuji 3 Jan).
+- **Dropped:** USJ, 6:30 Kizu on 26 Dec, Monkey Park + Ryoan-ji (29 Dec), Hakone Ekiden (2 Jan), Kennin-ji (28 Dec), Skytree (31 Dec).
+- **Nightlife** is marked *optional* everywhere, so anyone can peel off home.
+- The sheet's grid shows these blocks: green = cooldown, light blue = free explore.
+
 ## 1. Public holidays, closures and events (every date that matters)
 
 ### Japan
@@ -71,42 +80,44 @@ Useful stops: Hanazono-cho → Daikokucho is 1 stop (Kizu), → Namba is 2 stops
 - 20:00 land at KIX. **Nankai Rapid to Namba (~45 min, ¥970)** → Yotsubashi Line, 2 stops. Or 3 taxis / 1 jumbo taxi (9 seats) with luggage, about ¥18–20k per taxi from KIX.
 - 7-Eleven/Lawson dinner. ⚠️ Confirm the apartment includes the nights of **26 Dec**.
 
-#### ✏️ Wed 23 Dec: MINAMI (Namba · Amerikamura · Dotonbori). Kizu is closed today
+#### ✏️ Wed 23 Dec: MINAMI, slow start. Kizu is closed today
 | Time | Stop | Transit |
 |---|---|---|
-| 10:45 | Queue at **Hitomukashi** (rice bowl, weekday lunch 11–2, no bookings). 9 people → expect to be split across seatings | Yotsubashi Line Hanazono-cho → Namba, 4 min |
-| 12:30–16:00 | **Amerikamura thrifting** (Triangle Park, Big Step, vintage shops along Ebisu-bashi/Mitsudera). Shops open about 12 | Walk 10 min north |
-| 16:00 | Shinsaibashi-suji arcade → **Midosuji Illumination** (until 31 Dec, ~17:00–01:00) | Walk |
-| 16:50–17:30 | **Dotonbori: the Glico sign at blue hour** (from Ebisu Bridge) | Walk 5 min |
-| 18:30 | **Osaka Tonkatsu** (the 5 cm, 24-hour sous-vide katsu) | Dotonbori |
-| 20:30+ | Hozenji Yokocho (lantern-lit alley) → **Ura-Namba bars** (standing bars that fit 9 if you split into 2–3 groups) | Walk |
+| to 10:30 | 🟩 **Sleep in.** You landed at about 10pm | — |
+| 11:00 | **Hitomukashi** rice bowl (queue from 10:45, no bookings, seated in rounds) | Yotsubashi Line → Namba, 4 min |
+| 12:00–15:00 | 🟦 **Free explore: Amerikamura thrifting** (Triangle Park, Big Step, vintage shops). Split up; meet at 15:00 | Walk 10 min |
+| 15:00–16:30 | 🟩 **Cooldown:** back to the stay (2 stops) for a nap or shower | Yotsubashi Line |
+| 17:00 | **Dotonbori**, the Glico sign at blue hour (16:50) + street food | 2 stops |
+| 18:30 | **Osaka Tonkatsu** (12 seats, cash; 2 rounds). Backup: Yakiniku Pomuru 3.73 | Walk |
+| 20:00+ | 🟦 *Optional:* Hozenji Yokocho → Ura-Namba bars, or an early night | Walk |
 
-Tip: the "24 hours" is the cooking time, not the opening hours. **12 counter seats, cash only, closes when sold out**, so go mid-afternoon in two rounds if the 18:30 queue is long.
-
-#### ✏️ Thu 24 Dec: UNIVERSAL STUDIOS JAPAN (moved from Sat 26)
-- Travel: Hanazono-cho → Namba → **Hanshin Namba Line Osaka-Namba → Nishikujo (~10 min) → JR Yumesaki Line → Universal City (5 min)**. About 40 min in total. Be at the gates **30–45 min before opening**.
-- **Tickets:** 1-Day Studio Pass about ¥8,600–10,900 (dated, variable price). **Express Pass** about ¥7,800–30,000 and sells out at peak. Area timed-entry for **Super Nintendo World** is needed if you don't have an Express Pass that includes it. ⚠️ Buy today.
-- The Christmas show runs nightly to 11 Jan. Universal Holiday Wonders runs to 17 Jan.
-- Christmas Eve dinner: eat at CityWalk, or ⚠️ book a table for 9 in Namba (date-night demand).
-- *Not doing USJ?* Go to Nara today instead (see Sat 26) and do Kobe/Himeji on 26.
-
-#### ✏️ Fri 25 Dec: KITA LOOP (Kizu → Nakazakicho → Osaka Castle → Umeda → Kyobashi)
+#### ✏️ Thu 24 Dec: KITA EASY DAY + Christmas Eve (USJ removed)
 | Time | Stop | Transit |
 |---|---|---|
-| 07:00–08:30 | **Kizu Market breakfast** (sushi, grilled seafood; shops close about 11) | Walk 15 min or 1 stop to Daikokucho |
-| 09:15 | **Onigiri Gorichan** (opens 7am; get a few takeaway onigiri if you're still full) | Midosuji Line Daikokucho → Umeda ~12 min, then walk 10 min (or Tanimachi Line to Nakazakicho) |
-| 10:00–12:30 | **Nakazakicho cafe hopping** (old wooden houses turned cafes and vintage shops). Most open 11–12, so arrive about 10:30 and walk the lanes first | Walk |
-| 13:00–15:15 | **Osaka Castle Park + Main Tower** (open 9:00–18:00 ❓, last entry 17:30; ¥600–1,200 ❓; **last chance, it closes 28 Dec – 1 Jan**). Climb to the top for the views | Tanimachi Line Nakazakicho → Tanimachi 4-chome, 6 min |
-| 15:30–17:30 | **Umeda Sky Building Floating Garden at sunset (~16:53)**. Christmas market at the base (**last day 25 Dec**). Tickets about ¥2,000 | JR Loop Line Osakajokoen → Osaka, 8 min, then walk 10 min |
-| 18:30 | **Tachi Zushi Maguro Ittetsu** (standing sushi, Kyobashi, 2 min from the station, about ¥2–3k; open 5pm–3am). Go as 2 groups of 4–5 | JR Loop Osaka → Kyobashi, 7 min |
-| 20:00+ | Kyobashi's cheap izakaya alleys | Walk |
+| to 10:00 | 🟩 **Slow morning, no alarm** | — |
+| 10:30 | **Onigiri Gorichan** (queue) | Subway → Nakazakicho |
+| 11:30–13:30 | 🟦 **Free explore: Nakazakicho** café lanes + vintage | Walk |
+| 13:30 | **Mugi to Mensuke** ramen (Tabelog 3.92, Top 100; closed Tue) | Walk 10 min to Nakatsu |
+| 14:30–16:00 | 🟩 **Cooldown:** LUCUA / Grand Front café, or back to the stay | Walk |
+| 16:00–17:30 | **Umeda Sky Floating Garden** at sunset (16:53) + German Christmas market at its base | Walk |
+| 18:00 | 🔒⚠️ **Christmas Eve dinner for 9. Book now** (date-night demand). Pick: **Yoshoku Izumi** 4.00, Oebashi, about ¥8–10k | 1 stop |
+| 20:00+ | 🟦 *Optional:* Nakanoshima + Midosuji illuminations walk | Walk |
 
-#### ✏️ Sat 26 Dec: NARA day trip (or Kobe/Himeji) + Shinsekai night
-- Optional 6:30 Kizu breakfast (it opens at 5:30 on Saturdays).
-- 08:00 **Kintetsu Rapid Express, Osaka-Namba → Kintetsu-Nara (~40 min, ¥680)**. Saturday + year-end = coach tours from about 10am, so be early.
-- 08:45 **Todai-ji** (Nov–Mar 8:00–17:00, ¥800) → **Nara Park deer** (crackers ¥200) → **Kasuga Taisha** lantern paths (outer grounds free) → lunch in **Naramachi**.
-- 14:30 head back. 16:30 **Shinsekai** (Tsutenkaku tower, a kushikatsu snack). **18:30 KITAN HIBIKI** steak, Namba (Tabelog 3.50; book; 27 seats; about ¥8–10k). Then a **night out in Namba/Ura-Namba**.
-- *Kobe/Himeji option:* JR Special Rapid to Himeji ~60 min. Himeji Castle ¥1,000 for visitors (❓ non-residents pay a surcharge since 2026; check). Back via Kobe for Kobe beef + the Harborland lights.
+#### ✏️ Fri 25 Dec: CASTLE + KYOBASHI
+| Time | Stop | Transit |
+|---|---|---|
+| 08:00–09:30 | **Kizu Market breakfast** | Walk 15 min |
+| 10:00–12:30 | **Osaka Castle + Main Tower** (last chance: it closes 28 Dec – 1 Jan) | Subway → Tanimachi 4-chome |
+| 12:30 | Lunch at **Jo-Terrace** by the castle | Walk |
+| 14:00–16:30 | 🟩 **Cooldown / free:** rest, laundry, or Shinsaibashi shopping on your own | — |
+| 17:30 | **Tachi Zushi Maguro Ittetsu** standing sushi (2 groups). Backup: Kyoshoran yakiniku 3.91 | JR Loop → Kyobashi |
+| 19:00+ | 🟦 *Optional:* Kyobashi izakaya alleys | Walk |
+
+#### ✏️ Sat 26 Dec: NARA + Shinsekai night (no 6:30 start)
+- 08:30 **Kintetsu Namba → Nara** (40 min, ¥680). 09:30 **Todai-ji** → deer park → **Kasuga Taisha**.
+- 12:00 lunch at **Gen** soba (4.01) or **Izumo Soba Dandan** (3.72). 🟦 Then free time in the Naramachi lanes.
+- 14:30 back. 🟩 **15:30–17:00 cooldown:** confirm tonight's bed and pack for Kyoto.
+- 17:00 **Shinsekai** (a kushikatsu snack) → **18:30 KITAN HIBIKI** steak (book). 🟦 *Optional:* Namba night out.
 
 ### KYOTO, 9 people. Base: Excellence Inn Nishihonganji (10 min walk to Kyoto Stn)
 JR Kyoto Station is the hub. Fushimi Inari is 5 min away (JR Nara Line), Arashiyama 15 min (JR Sagano Line). Kawaramachi/Gion: 10 min by Karasuma subway + Hankyu, or taxi about ¥1,500 per car.
@@ -123,6 +134,7 @@ JR Kyoto Station is the hub. Fushimi Inari is 5 min away (JR Nara Line), Arashiy
 | 19:30+ | Kiyamachi bars | Walk |
 
 #### ✏️ Mon 28 Dec: SOUTH-EAST HIGASHIYAMA (Fushimi Inari → Kiyomizu → Gion)
+> 🟩 **Cooldown 13:30–15:30:** hotel nap after the 7am Fushimi start. Kennin-ji is dropped; Gion is 🟦 free time from 16:00.
 | Time | Stop | Transit |
 |---|---|---|
 | 07:00–09:00 | **Fushimi Inari**: walk to the Yotsutsuji viewpoint (~1.5 h round trip). The torii gates are empty before 8am. Free, open 24 h | JR Nara Line Kyoto → Inari, 5 min |
@@ -137,6 +149,7 @@ JR Kyoto Station is the hub. Fushimi Inari is 5 min away (JR Nara Line), Arashiy
 ⚠️ Note: from about 29 Dec, Kyoto's shrines get busy with New Year preparation. Fushimi Inari gets about 2.5 million visitors over 1–3 Jan, but on 28 Dec it is normal.
 
 #### ✏️ Tue 29 Dec: WEST KYOTO (Arashiyama → Kinkaku-ji)
+> **Changes:** leave at 08:00 (no 7:45). Monkey Park and Ryoan-ji are dropped. 🟩 **Cooldown 15:30–18:00** (yen, IC cards, packing), then an early night.
 | Time | Stop | Transit |
 |---|---|---|
 | 07:45 | JR Sagano Line Kyoto (or Tambaguchi, closer to the hotel) → Saga-Arashiyama, 15 min | — |
@@ -153,6 +166,7 @@ JR Kyoto Station is the hub. Fushimi Inari is 5 min away (JR Nara Line), Arashiy
 Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marunouchi Line to Ginza/Tokyo Stn. Oedo Line to Monzen-Nakacho, ~20 min.
 
 #### 🔒✏️ Wed 30 Dec: Shinkansen → Shinjuku-gyoemmae (Manda Jiro) → Shibuya Sky → Shinjuku nights
+> 🟩 **Cooldown 17:30–19:00:** check in after Shibuya Sky. Golden Gai is optional.
 | Time | Stop | Transit |
 |---|---|---|
 | 08:00 | **Join Manda Jiro's web queue from 8am** (link in its Instagram profile). **Today is lunch only; it's closed 31 Dec – 5 Jan, reopens 6 Jan** | — |
@@ -164,6 +178,7 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 | 19:00+ | **Shinjuku: Omoide Yokocho** (yakitori) → **Golden Gai** (bars seat 5–8, so split into 3 groups of 3; some charge a cover of ¥500–1,000). Some Golden Gai bars close 31 Dec – 3 Jan, so tonight is the night | Yamanote back, 7 min |
 
 #### ✏️ Thu 31 Dec (New Year's Eve): UENO · ASAKUSA
+> 🟩 **Cooldown 14:30–17:30:** nap before the countdown. Skytree is dropped.
 | Time | Stop | Transit |
 |---|---|---|
 | 09:00–10:30 | **Ameyoko** year-end market: the busiest shopping day of the year, so go before 10:30 (crab, tuna and snacks at Ueno–Okachimachi prices) | JR Chuo Rapid Shinjuku → Kanda, then Yamanote to Ueno or Okachimachi (~20 min) |
@@ -184,7 +199,8 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 | 15:00 | **Yurikamome → Odaiba**: the life-size Gundam (DiverCity), Odaiba Seaside Park beach. **Rainbow Bridge + Tokyo Tower at sunset (~16:38)** from Odaiba Marine Park | Yurikamome ~15 min |
 | 18:30 | **Kakida Sushi, Shinjuku South** (all-you-can-eat omakase, 12–23:00, **open every day of the year**, 140 seats + private rooms). ⚠️ Book for 9. **30 Dec – 3 Jan: 25% service charge + ¥1,000 drink minimum, so budget ¥15–20k each** | Rinkai Line → Osaki → JR Saikyo → Shinjuku (~25 min) |
 
-#### ✏️ Sat 2 Jan: EAST TOKYO LOOP (Otemachi → Imperial Palace → Ginza → Monzen-Nakacho)
+#### ✏️ Sat 2 Jan: PALACE → KAGURAZAKA → FUKAGAWA (Ginza optional)
+> **Changes:** Hakone Ekiden is dropped (start 08:30). 13:00–14:30 is 🟦 free time (Kagurazaka lanes **or** Ginza sales). 🟩 15:00 coffee cooldown at Kiyosumi-Shirakawa (Blue Bottle / Kiyosumi Garden), 1 stop from Monzen-Nakacho.
 | Time | Stop | Transit |
 |---|---|---|
 | 07:40 | Optional: **Hakone Ekiden start** in front of the Yomiuri Shimbun building, Otemachi (~8:00). Free, a big atmosphere | Marunouchi Line Shinjuku → Otemachi, 17 min |
@@ -195,12 +211,14 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 | 16:45 | **Tonkatsu Marushichi**: only **8 seats**, no bookings, cash/PayPay. Arrive 16:45 and split 5 + 4 (dine-in 17:00–20:00; lunch is takeaway only). ⚠️ ❓ New Year opening unknown, so call or check Tabelog. **Fallback:** Monzen-Nakacho's izakaya streets (one of Tokyo's best old-school drinking areas), and Marushichi on 6 Jan lunch instead | Walk |
 
 #### ✏️ Sun 3 Jan: MT FUJI · KAWAGUCHIKO (by train)
+> 🟩 Evening is a cooldown: dinner near the hotel and an early night.
 - **Out:** **Fuji Excursion limited express, Shinjuku → Kawaguchiko, ~1h50, about ¥4,000 each way, all seats reserved** (⚠️ book on JR East's Eki-net). Take the ~7:30 train. Highway buses (~¥2,200) are fine going out but **avoid them for the return**: the New Year U-turn jams peak on 2–3 Jan, with 25 km jams recorded near the Kobotoke Tunnel on the Chuo Expressway.
 - **Order:** 9:30 **Chureito Pagoda** (Arakurayama Sengen Park; 398 steps; free; the classic shot of pagoda + Fuji, sharpest in the morning) → Fujikyu train to Kawaguchiko → **Oishi Park, north shore** (Fuji reflected in the lake, best before noon) → lunch: **hoto noodles** → **Kachi Kachi Ropeway** (~¥1,000 return) → Lawson Kawaguchiko-ekimae (the photo spot; **be respectful, it's had complaints from overtourism**).
 - 16:00–17:00 train back. Winter is when Fuji is most likely to be visible.
 - ❌ Avoid Hakone on 2–3 Jan (Ekiden road closures; Lake Ashi road one-way 31 Dec – 3 Jan ❓).
 
 #### ✏️ Mon 4 Jan: WEST TOKYO (Kichijoji → Koenji)
+> Slow morning. Kichijoji and Koenji are 🟦 free time, with a 🟩 17:30–19:00 cooldown before the izakaya.
 | Time | Stop | Transit |
 |---|---|---|
 | 10:30 | **Inokashira Park** (swan boats, ¥700/30 min) | JR Chuo Rapid Shinjuku → Kichijoji, 15 min |
@@ -210,6 +228,7 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 | 19:00+ | **Koenji izakaya & bar streets** (Koenji Gado-shita under the tracks, Junjo shopping street; small bars that like groups of 3–4) | Walk |
 
 #### ✏️ Tue 5 Jan: NAKAMEGURO · YUTENJI · SHIMOKITAZAWA
+> 🟩 **Cooldown 15:30–17:00** at the hotel (start packing) before Jumbo Hanare. Split lunch: SAVOY (10 seats) and ALDEBARAN burgers 3.95, 3 min apart.
 | Time | Stop | Transit |
 |---|---|---|
 | 09:30 | **Nakameguro**: Meguro River walk, **Starbucks Reserve Roastery** (opens 7:00; quieter before 10) | JR Shinjuku → Ebisu, then Hibiya Line 1 stop (~15 min) |
@@ -219,6 +238,7 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 | 20:30+ | **Last big night**: Shinjuku Kabukicho/Golden Gai or Roppongi | Marunouchi Line Hongo-Sanchome → Shinjuku, 15 min |
 
 #### 🔒✏️ Wed 6 Jan: Shinjuku / Akihabara → Narita
+> Slow morning. 🟩 15:30 café cooldown before collecting bags.
 - **Check out**, keep bags at the hotel front desk (or coin lockers at Shinjuku; large lockers ~¥700–900 and fill up).
 - 11:00 **Ramen Break Beats**, Yutenji (Tabelog 3.85; **Wed–Sat only**; TableCheck opens **7 days ahead at 9pm JST, i.e. 30 Dec**; ¥500 booking fee).
 - 13:00–16:30 **Shimokitazawa thrifting** (New York Joe Exchange, Flamingo, Mother; Reload and Bonus Track). Manda Jiro (reopens today) is the backup lunch if Break Beats is full.
@@ -339,7 +359,7 @@ Fill any gaps with: **Sun Island Snow Sculpture Expo** (2024 price ¥198 ❓; be
 
 | City | Hotspots that get packed | Tactics | Where to go when it's packed or closed |
 |---|---|---|---|
-| **Osaka** | USJ (25–31 Dec, 2–3 Jan), Dotonbori after 18:00, Kuromon Market (tourist prices), Nara on the 26th (a Saturday) | USJ on a weekday with an Express Pass; Dotonbori at 16:45 for blue hour, then eat after 21:30; Nara at 8:30 | **Kizu instead of Kuromon** (locals' market). **Nakazakicho / Kyobashi / Ura-Namba** instead of Dotonbori proper. **Shinsekai** in the evening |
+| **Osaka** | Dotonbori after 18:00, Kuromon Market (tourist prices), Nara on the 26th (a Saturday) | USJ on a weekday with an Express Pass; Dotonbori at 16:45 for blue hour, then eat after 21:30; Nara at 8:30 | **Kizu instead of Kuromon** (locals' market). **Nakazakicho / Kyobashi / Ura-Namba** instead of Dotonbori proper. **Shinsekai** in the evening |
 | **Kyoto** | Fushimi Inari (and 1–3 Jan: 2.5 M visitors), Kiyomizu + Sannenzaka 10:00–16:00, Arashiyama bamboo after 9:00, Nishiki Market at midday, Kinkaku-ji | Inari at 7:00, Arashiyama at 8:00, Kiyomizu before 10:00. Use JR/Keihan trains (buses get stuck in year-end traffic) | **Okochi Sanso** (instead of the bamboo grove), **Kennin-ji** (big, calm Zen temple in Gion), the Kamo River banks, **Kawaramachi vintage shops** |
 | **Tokyo** | Ameyoko on 31 Dec, Meiji Jingu 1–3 Jan, Senso-ji at midnight & 1–3 Jan, Imperial Palace on 2 Jan, Shibuya Sky sunset slots, department stores on opening morning 2 Jan, Tsukiji at year-end | Arrive before 9:00 / 10:30; book timed tickets; a small shrine on 1 Jan; train (not bus) to Fuji on 3 Jan | **1 Jan:** teamLab, Odaiba, Skytree/Tokyo Tower, Kakida Sushi. **Any closed day:** Shinjuku Kabukicho, Akihabara, convenience-store food runs. **Smaller shrines:** Hanazono (Shinjuku), Tomioka Hachimangu (Monzen-Nakacho), Hie Shrine (Akasaka) |
 | **Shanghai** | The Bund 19:00–21:00 at weekends, Yu Garden and City God Temple at weekends, Wukang Mansion, Nanjing Rd East | Yu Garden at opening; Suzhou on a weekday; Wukang Rd before 10:00 | **North Bund / Rockbund** (quieter views), **West Bund riverside**, Anfu Rd side streets, Columbia Circle |

@@ -7,7 +7,7 @@
 |---|---|---|
 | 23 Dec | Kizu Market closed | Minami day instead |
 | 24 Dec | Christmas Eve = couples' date night; restaurants book out | Book dinner for 9 now |
-| 25–31 Dec | USJ peak days | USJ moved to Thu 24 |
+| 25–31 Dec | USJ peak days | USJ removed from the plan |
 | 28 Dec – 1 Jan | Osaka Castle Main Tower closed | Done on 25 Dec |
 | 26–31 Dec | Nijo Castle (part or all) closed | Dropped |
 | 29 Dec – 3 Jan | Japan's year-end shutdown: government, post, museums, Shinjuku Gyoen, many small restaurants | Phone ahead to small places; use chains and big attractions |
