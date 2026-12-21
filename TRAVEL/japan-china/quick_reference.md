@@ -13,14 +13,14 @@
 | Wed 20 Jan | Chongqing → Sydney, 9:15pm | Airport 6:15pm |
 
 ## Booking deadlines
-- **Now:** Kyoto → Tokyo Nozomi seats (30 Dec), Christmas Eve dinner for 9 (Yoshoku Izumi, Oebashi), Shibuya Sky sunset slot (30 Dec), travel insurance.
+- **Now:** Kyoto → Tokyo Nozomi seats (30 Dec), Christmas Eve dinner for 9 (Yoshoku Izumi, Oebashi), travel insurance. (Shibuya Sky + omakase for 3 Jan: already booked.)
 - **Tonight, 2am Sydney (00:00 JST 21 Dec):** Hikiniku to Come on TableCheck for Mon 28 Dec.
 - **Before 27 Dec:** phone Tai Sushi (075-221-6598) for 9 on Sun 27 Dec. Book Kakida Sushi (1 Jan) and Nikuya no Daidokoro Ueno Koen-mae (31 Dec).
 - **Now (new top-rated picks):** phone or use the official site for **Yakiniku Jumbo Hanare** (03-5689-8705) for Tue 5 Jan, 5:30pm. It is very hard to get in. Book **KITAN HIBIKI** for Sat 26 Dec dinner and phone **SAVOY Azabu-Juban** (03-3451-6699) for Tue 5 Jan, 11:30 lunch, split into 2 groups because it has 10 seats.
 - **Wed 30 Dec, 9pm JST (11pm Sydney):** Ramen Break Beats opens bookings on TableCheck for Wed 6 Jan (¥500 per person).
 - **Thu 31 Dec, 12 noon JST:** 400℃ Pizza opens bookings on TableCheck for Sat 2 Jan.
 - **By 29 Dec:** withdraw yen (bank counters close 31 Dec – 3 Jan; 7-Eleven ATMs work 24/7).
-- **Before 30 Dec:** teamLab (1 Jan slot), Fuji Excursion train (3 Jan, Eki-net).
+- **Before 30 Dec:** teamLab (1 Jan slot). Fuji is dropped, so no Fuji Excursion train is needed.
 - **Before 6 Jan:** Pudong 1am pick-up, Ice & Snow World tickets, Alipay and the China eSIM set up.
 - **2 Jan:** Xi'an → Chongqing G train (sales open 15 days ahead).
 - **Before 13 Jan:** Terracotta Warriors tickets (real-name, passport).

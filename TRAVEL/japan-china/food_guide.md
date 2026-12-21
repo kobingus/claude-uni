@@ -85,7 +85,7 @@ How these were picked. Tabelog's rating-sorted list was pulled for every area on
 | | | [Kitchen Papa](https://tabelog.com/en/kyoto/A2601/A260501/26003707/) **3.68** 100 | Hamburg steak · ¥1–2k | Near Kitano-Tenmangu, after Kinkaku-ji | Thu |
 | | | [Ebata](https://tabelog.com/en/kyoto/A2601/A260501/26001035/) **3.70** | Yakiniku · ¥6–8k dinner | Kinkaku-ji area. Last-night dinner in Kyoto | Wed |
 | Wed 30 Dec ⚠️ | Shinjuku-gyoemmae → Shibuya → Shinjuku | [Konjiki Hototogisu](https://tabelog.com/en/tokyo/A1304/A130402/13222172/) **3.77** | Ramen · ¥1–2k | Shinjuku-gyoemmae. Backup if the Manda Jiro queue is too long | Sun, Mon |
-| | | [Sumibi Yaki Yuji](https://tabelog.com/en/tokyo/A1303/A130301/13001794/) **4.16** | Yakiniku/offal · ¥6–8k | Shibuya. Dinner after Shibuya Sky (book) | Sun, holidays |
+| | | [Sumibi Yaki Yuji](https://tabelog.com/en/tokyo/A1303/A130301/13001794/) **4.16** | Yakiniku/offal · ¥6–8k | Shibuya. Dinner after exploring Shibuya (book) | Sun, holidays |
 | | | [Katsu Pulipo](https://tabelog.com/en/tokyo/A1304/A130401/13264309/) **3.82** | Tonkatsu · ¥4–5k lunch | Kabukicho. Before the Shinjuku night out | – |
 | | | [Spicy Curry Hangetsu](https://tabelog.com/en/tokyo/A1304/A130401/13211678/) **3.79** 100 | Curry · ¥1–2k lunch | Kabukicho | – |
 | Thu 31 Dec ⚠️ | Ueno → Asakusa | [Ponta Honke](https://tabelog.com/en/tokyo/A1311/A131101/13003587/) **3.76** | Tonkatsu (est. 1905) · ¥4–5k lunch | Ueno-Hirokoji. Lunch after Ameyoko | Mon |

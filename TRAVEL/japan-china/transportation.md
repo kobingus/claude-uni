@@ -11,7 +11,7 @@ Prices are approximate, per person. Exchange rates assumed: ¥100 JPY ≈ A$1.00
 | Kyoto → Tokyo (30 Dec) | **Nozomi**, reserved | 2h15 | ~¥14,500 incl. New Year surcharge (~A$145) | ⚠️ **Book now on SmartEX.** Nozomi is all-reserved at New Year. Pick "seat with oversized baggage area" for bags over 160 cm |
 | Kyoto → Tokyo, cheaper luggage option | Send big bags ahead by **Yamato TA-Q-BIN** from the Kyoto hotel to the Tokyo hotel | next day+ | ~¥2,500/bag | Allow extra days at year-end. Keep a day bag with you |
 | Tokyo local (30 Dec – 6 Jan) | **Suica/PASMO** on your phone (Apple Wallet / Google Wallet) | – | ~¥800–1,200/day | **Skip the JR Pass.** Add the Tokyo Subway 72h ticket (¥2,000) only for days with lots of subway trips (it doesn't cover JR lines) |
-| Shinjuku → Kawaguchiko (3 Jan) | **Fuji Excursion limited express** (all reserved) | ~1h50 | ~¥4,000 each way | Book on Eki-net. **Not the highway bus home**: New Year return-traffic jams peak 2–3 Jan |
+| ~~Shinjuku → Kawaguchiko (3 Jan)~~ DROPPED 21 Dec | **Fuji Excursion limited express** (all reserved) | ~1h50 | ~¥4,000 each way | Book on Eki-net. **Not the highway bus home**: New Year return-traffic jams peak 2–3 Jan |
 | Tokyo → Narita (6 Jan, 10:20pm flight) | **Keisei Skyliner** from Ueno/Nippori, or N'EX from Shinjuku/Tokyo | 41–90 min | ¥2,600–3,100 | **Be at the airport by 7:20pm** |
 
 ## China

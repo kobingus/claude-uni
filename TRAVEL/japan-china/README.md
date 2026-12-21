@@ -27,7 +27,7 @@ The trip architect, food, logistics, local intel and budget helpers researched s
 | **Nijo Castle and Tsukiji dropped**; Shinjuku Gyoen is closed 29 Dec – 3 Jan | Year-end closures |
 | **1 Jan = teamLab + Odaiba + Kakida Sushi** | Most of Tokyo is shut; these stay open |
 | **2 Jan = one east-side loop:** Ekiden start → palace greeting → Ginza sales → Monzen-Nakacho shrine + Marushichi | Each stop is 5–15 min from the next |
-| **Fuji on 3 Jan by train** (Fuji Excursion), not bus | Return-traffic jams peak 2–3 Jan |
+| **Fuji dropped (21 Dec).** 3 Jan is now a chill day: onsen, then Shibuya Sky (booked) and an omakase (booked) | Group already booked both |
 | **Suzhou on Fri 8 Jan, Wulong on Mon 18 Jan** | Avoid the weekend crowds |
 | **Xi'an → Chongqing train sale is 2 Jan** (not 1 Jan); about ¥384–464 | 12306's 15-day window |
 | **No train passes**: IC card everywhere | Pay as you go wins for this plan |
@@ -41,7 +41,7 @@ The trip architect, food, logistics, local intel and budget helpers researched s
 2. **Book Kyoto → Tokyo seats (30 Dec) now.** During the New Year peak, every seat on a Nozomi is reserved, so you can't just turn up without a ticket. Book on SmartEX for all 9 people, and pick **"seat with oversized baggage area"** for any suitcase over 160 cm (length + width + height). Bringing a big case without that seat costs ¥1,000. Fallback: Hikari trains still have unreserved cars.
 3. **Don't take the shinkansen from Osaka to Kyoto (27 Dec).** Take the **JR Special Rapid** from Osaka Station to Kyoto Station: about 29 minutes, about ¥580. That's cheaper than the shinkansen, and no slower once you count getting to Shin-Osaka. Your Kyoto hotel is a 10-minute walk from Kyoto Station.
 4. **Decide about the 5 Jan capsule hotel.** The Payments tab says Tokyo accommodation runs **30 Dec – 6 Jan**, which already covers the night of 5 Jan. If so, drop the capsule. It saves money, and you avoid capsule lockers that can't fit 20–30 kg suitcases (many capsule hotels are also single-gender).
-5. **Tonight at 2am Sydney time:** book Hikiniku to Come (Kyoto, 28 Dec) on TableCheck. Also book Christmas Eve dinner for 9 (Yoshoku Izumi suggested) and the Shibuya Sky sunset slot (30 Dec).
+5. **Tonight at 2am Sydney time:** book Hikiniku to Come (Kyoto, 28 Dec) on TableCheck. Also book Christmas Eve dinner for 9 (Yoshoku Izumi suggested) and (done) Shibuya Sky for 3 Jan (was 30 Dec).
 6. **Top-rated Tabelog picks (3.4+) added.** Book Yakiniku Jumbo Hanare (5 Jan), KITAN HIBIKI (26 Dec) and SAVOY Azabu-Juban (5 Jan) now. Ramen Break Beats opens bookings at 9pm JST on 30 Dec, and 400℃ Pizza at noon JST on 31 Dec. Full list in quick_reference.md.
 7. **China setup:** Alipay (and/or WeChat Pay) linked to a Visa or Mastercard, a China eSIM that works around the Great Firewall (roaming), and Amap + DiDi + Trip.com installed. Bring **3C-certified power banks**: China doesn't allow power banks without the 3C mark on domestic flights, and you have two.
 8. **Visa:** Australians get **30 days visa-free** in China, now extended to 31 Dec 2028. You're there about 14 days, so you're fine. Check the Chinese Embassy site anyway.

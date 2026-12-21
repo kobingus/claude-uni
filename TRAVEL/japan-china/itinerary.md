@@ -9,7 +9,7 @@ The 5 helpers' findings, checked against each other. Full reports are in [resear
 - 🟩 **Cooldown:** at least one 1.5–3 hr rest block every day, timed after early starts (28 Dec), before late nights (31 Dec) and after travel days.
 - 🟦 **Free explore:** 2–3 hrs a day with no fixed stops. Split up and meet at a set time.
 - **Slow mornings:** 23 Dec, 24 Dec, 1 Jan, 4 Jan and 6 Jan.
-- **Early alarms:** only where they beat the crowds (Fushimi Inari 28 Dec, Imperial Palace 2 Jan) or where a booking forces one (Nozomi 30 Dec, Fuji 3 Jan).
+- **Early alarms:** only where they beat the crowds (Fushimi Inari 28 Dec, Imperial Palace 2 Jan) or where a booking forces one (Nozomi 30 Dec). Fuji is dropped, so 3 Jan is a chill day.
 - **Dropped:** USJ, 6:30 Kizu on 26 Dec, Monkey Park + Ryoan-ji (29 Dec), Hakone Ekiden (2 Jan), Kennin-ji (28 Dec), Skytree (31 Dec).
 - **Nightlife** is marked *optional* everywhere, so anyone can peel off home.
 - The sheet's grid shows these blocks: green = cooldown, light blue = free explore.
@@ -33,7 +33,7 @@ The 5 helpers' findings, checked against each other. Full reports are in [resear
 | **Thu 31 Dec (Omisoka)** | Ameyoko's peak year-end shopping day. Toyosu closed. Kizu closed 31 Dec – 4 Jan. Restaurants close early. Shrines and temples hold midnight rituals. Shibuya's street countdown has been cancelled for 6 years running, so don't go there | Morning Ameyoko, Asakusa, countdown at Senso-ji or Meiji Jingu. ⚠️ Check whether trains run all night (JR East has scaled back its all-night New Year's Eve trains in recent years ❓). |
 | **Fri 1 Jan (Ganjitsu, national holiday)** | Most shops and restaurants shut. Meiji Jingu gets millions of visitors over the first 3 days. Shibuya Sky holds a sunrise prayer event (330 tickets, on sale from 1 Dec, probably sold out). Big attractions (teamLab, Skytree, Tokyo Tower) are generally open ❓ (check each) | teamLab + Odaiba + Kakida Sushi (open every day of the year). |
 | **Sat 2 Jan** | **Imperial Palace New Year Greeting.** The 2026 gates were open 9:30–14:10, with 5 balcony appearances (2025: 10:10, 11:00, 11:50, 13:30, 14:20). It's free and needs no booking. ❓ The 2027 times are announced in late Dec. **Hakone Ekiden starts at Otemachi about 8:00.** New Year sales (hatsuuri): **SHIBUYA109 2–11 Jan**, Scramble Square "Scramble New Year" 2–11 Jan, most department stores 2 Jan (❓ Takashimaya's lucky-bag pickups are listed for 3–4 Jan) | East Tokyo loop. Lucky bags (fukubukuro) sell out within hours of opening. |
-| Sun 3 Jan | Ekiden return leg. **The U-turn traffic peak on expressways.** Hakone roads closed while runners pass (avoid Hakone on 2–3 Jan) | Go to Fuji by train. |
+| Sun 3 Jan | Ekiden return leg. **The U-turn traffic peak on expressways.** Hakone roads closed while runners pass (avoid Hakone on 2–3 Jan) | Stay in Tokyo (Fuji dropped). |
 | Mon 4 Jan | Businesses reopen (first work day). Shinjuku Gyoen reopens. Tsukiji reopens about 5 Jan | Koenji thrift shops mostly open again ❓. |
 | Wed 6 Jan | **Manda Jiro reopens.** Toyosu and Tsukiji: 6 Jan is a Wednesday, a likely market closed day ❓ (the 2027 calendar isn't out yet) | Manda Jiro lunch, not Tsukiji. |
 | Mon 11 Jan | Coming of Age Day (the group is in China by then) | — |
@@ -165,8 +165,8 @@ JR Kyoto Station is the hub. Fushimi Inari is 5 min away (JR Nara Line), Arashiy
 ### TOKYO, 9 people, 30 Dec – 6 Jan. Assumed base: Shinjuku
 Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marunouchi Line to Ginza/Tokyo Stn. Oedo Line to Monzen-Nakacho, ~20 min.
 
-#### 🔒✏️ Wed 30 Dec: Shinkansen → Shinjuku-gyoemmae (Manda Jiro) → Shibuya Sky → Shinjuku nights
-> 🟩 **Cooldown 17:30–19:00:** check in after Shibuya Sky. Golden Gai is optional.
+#### 🔒✏️ Wed 30 Dec: Shinkansen → Shinjuku-gyoemmae (Manda Jiro) → Shibuya → Shinjuku nights
+> **Shibuya Sky moved to 3 Jan.** 14:00–17:00 is 🟦 free time in Shibuya. 🟩 **Cooldown 17:30–19:00:** check in. Golden Gai is optional.
 | Time | Stop | Transit |
 |---|---|---|
 | 08:00 | **Join Manda Jiro's web queue from 8am** (link in its Instagram profile). **Today is lunch only; it's closed 31 Dec – 5 Jan, reopens 6 Jan** | — |
@@ -174,7 +174,7 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 | 11:00 | JR to Shinjuku (Shinagawa → Shinjuku on the Yamanote, 19 min). Drop bags | — |
 | 11:45 | **Udon Manda Jiro** (Shinjuku Gyoemmae). ⚠️ Shinjuku Gyoen itself is **closed 29 Dec – 3 Jan** | Marunouchi Line, 1 stop / walk |
 | 14:00 | Shibuya: Shibuya Crossing, MIYASHITA PARK, Center Gai, **Shibuya 109**, Parco | JR Yamanote Shinjuku → Shibuya, 7 min |
-| 15:50–17:15 | **Shibuya Sky at sunset (~16:37)** (¥2,500–3,400; ⚠️ sunset slots sell out about 2 weeks ahead, so book the 15:40–16:00 slot today) | — |
+| 14:00–17:00 | 🟦 **Free explore in Shibuya** (Shibuya Sky is now on 3 Jan) | — |
 | 19:00+ | **Shinjuku: Omoide Yokocho** (yakitori) → **Golden Gai** (bars seat 5–8, so split into 3 groups of 3; some charge a cover of ¥500–1,000). Some Golden Gai bars close 31 Dec – 3 Jan, so tonight is the night | Yamanote back, 7 min |
 
 #### ✏️ Thu 31 Dec (New Year's Eve): UENO · ASAKUSA
@@ -210,12 +210,16 @@ Hubs: JR Yamanote Line. Shinjuku → Shibuya is 7 min, → Harajuku 4 min. Marun
 | 15:15 | **Monzen-Nakacho: Tomioka Hachimangu + Fukagawa Fudo-do** first-shrine-visit crowds, ~100 festival stalls (yatai), drum ceremonies at the Fudo-do | Hibiya Line Ginza → Kayabacho, then Tozai Line 1 stop (~12 min) |
 | 16:45 | **Tonkatsu Marushichi**: only **8 seats**, no bookings, cash/PayPay. Arrive 16:45 and split 5 + 4 (dine-in 17:00–20:00; lunch is takeaway only). ⚠️ ❓ New Year opening unknown, so call or check Tabelog. **Fallback:** Monzen-Nakacho's izakaya streets (one of Tokyo's best old-school drinking areas), and Marushichi on 6 Jan lunch instead | Walk |
 
-#### ✏️ Sun 3 Jan: MT FUJI · KAWAGUCHIKO (by train)
-> 🟩 Evening is a cooldown: dinner near the hotel and an early night.
-- **Out:** **Fuji Excursion limited express, Shinjuku → Kawaguchiko, ~1h50, about ¥4,000 each way, all seats reserved** (⚠️ book on JR East's Eki-net). Take the ~7:30 train. Highway buses (~¥2,200) are fine going out but **avoid them for the return**: the New Year U-turn jams peak on 2–3 Jan, with 25 km jams recorded near the Kobotoke Tunnel on the Chuo Expressway.
-- **Order:** 9:30 **Chureito Pagoda** (Arakurayama Sengen Park; 398 steps; free; the classic shot of pagoda + Fuji, sharpest in the morning) → Fujikyu train to Kawaguchiko → **Oishi Park, north shore** (Fuji reflected in the lake, best before noon) → lunch: **hoto noodles** → **Kachi Kachi Ropeway** (~¥1,000 return) → Lawson Kawaguchiko-ekimae (the photo spot; **be respectful, it's had complaints from overtourism**).
-- 16:00–17:00 train back. Winter is when Fuji is most likely to be visible.
-- ❌ Avoid Hakone on 2–3 Jan (Ekiden road closures; Lake Ashi road one-way 31 Dec – 3 Jan ❓).
+#### ✏️ Sun 3 Jan: CHILL DAY + SHIBUYA SKY + OMAKASE (Fuji dropped)
+| Time | Stop | Transit |
+|---|---|---|
+| to 11:00 | 🟩 **Sleep in, no alarm** | — |
+| 11:00–12:30 | Slow brunch near the hotel | Walk |
+| 12:30–15:00 | 🟩 **Thermae-yu onsen, Kabukicho** (natural hot spring with saunas and a lounge; ⚠️ no tattoos; check New Year hours). Shinjuku Gyoen is closed 29 Dec – 3 Jan and Meiji Jingu is packed for hatsumode, so the onsen is the calm option | 5 min walk |
+| 15:30–17:00 | 🔒 **Shibuya Sky (booked; slot time TBC)**. Sunset is about 16:43 | Yamanote → Shibuya, 7 min |
+| 17:00–18:15 | 🟦 **Free:** Oku-Shibuya / Kamiyamacho café stroll | Walk |
+| 18:30 | 🔒 **Omakase (booked; name + time TBC)** | — |
+| 20:30+ | 🟩 Easy night | — |
 
 #### ✏️ Mon 4 Jan: WEST TOKYO (Kichijoji → Koenji)
 > Slow morning. Kichijoji and Koenji are 🟦 free time, with a 🟩 17:30–19:00 cooldown before the izakaya.

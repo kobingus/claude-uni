@@ -15,7 +15,7 @@
 | 31 Dec | No Shibuya countdown; street drinking banned there 6pm–5am | Countdown at Senso-ji, Meiji Jingu or Zojoji |
 | 1 Jan | National holiday, the most-closed day | teamLab + Odaiba + Kakida Sushi |
 | 2 Jan | Imperial Palace New Year Greeting; department store sales start; Hakone Ekiden | East Tokyo loop |
-| 2–3 Jan | Expressway return-traffic peak; Hakone roads closed | Fuji by train on 3 Jan |
+| 2–3 Jan | Expressway return-traffic peak; Hakone roads closed | Fuji dropped; 3 Jan stays in Tokyo |
 | 31 Dec – 4 Jan | Tsukiji Outer Market mostly closed | Skipped |
 | 15 Jan | Laba Festival (Xi'an temples busy in the morning) | Big Wild Goose Pagoda in the afternoon |
 | 19 Jan | Chongqing school winter break starts | Ciqikou and the zoo early |
