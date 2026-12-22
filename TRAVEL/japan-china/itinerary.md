@@ -80,7 +80,7 @@ Useful stops: Hanazono-cho → Daikokucho is 1 stop (Kizu), → Namba is 2 stops
 - 20:00 land at KIX. **Nankai Rapid to Namba (~45 min, ¥970)** → Yotsubashi Line, 2 stops. Or 3 taxis / 1 jumbo taxi (9 seats) with luggage, about ¥18–20k per taxi from KIX.
 - 7-Eleven/Lawson dinner. ⚠️ Confirm the apartment includes the nights of **26 Dec**.
 
-> **22 Dec:** these 4 days follow the group's own plans, placed by area. Nara and Kizu Market are dropped (Kuromon replaces Kizu). Bookings kept: Osaka Tonkatsu (23), Christmas Eve dinner (24), Kitan Hibiki (26).
+> **22 Dec:** these 4 days follow the group's own plans, placed by area. Nara is dropped. Kizu Market is breakfast on 25 Dec; Kuromon is breakfast on 26 Dec. Bookings kept: Osaka Tonkatsu (23), Christmas Eve dinner (24), Kitan Hibiki (26).
 
 #### ✏️ Wed 23 Dec: SHINSAIBASHI · HORIE · AMERIKAMURA
 | Time | Stop |
@@ -115,7 +115,8 @@ The plan you sent had Katsuoji at 9:00, but it's about 1 hr from Hanazono-cho, s
 #### ✏️ Fri 25 Dec: OSAKA CASTLE + UMEDA
 | Time | Stop |
 |---|---|
-| 9:30 | 🟩 Slow morning + breakfast |
+| 8:30–9:30 | **Kizu Market breakfast** (sushi, grilled seafood; stalls wind down ~11). 15 min walk or 1 stop to Daikokucho |
+| 9:30–10:00 | Subway → Tanimachi 4-chome (~20 min) |
 | 10:00–11:45 | **Osaka Castle + grounds** (last chance: closed 28 Dec – 1 Jan) |
 | 12:00–13:15 | Sit-down lunch, Umeda: **Mugi to Mensuke** 3.92 (Top 100, Nakatsu) or **BOTANI curry** 3.81 (by the station) |
 | 13:15–14:30 | 🟦 Grand Front Osaka |
