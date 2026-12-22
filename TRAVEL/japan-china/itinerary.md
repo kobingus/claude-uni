@@ -80,44 +80,64 @@ Useful stops: Hanazono-cho → Daikokucho is 1 stop (Kizu), → Namba is 2 stops
 - 20:00 land at KIX. **Nankai Rapid to Namba (~45 min, ¥970)** → Yotsubashi Line, 2 stops. Or 3 taxis / 1 jumbo taxi (9 seats) with luggage, about ¥18–20k per taxi from KIX.
 - 7-Eleven/Lawson dinner. ⚠️ Confirm the apartment includes the nights of **26 Dec**.
 
-#### ✏️ Wed 23 Dec: MINAMI, slow start. Kizu is closed today
+> **22 Dec:** these 4 days follow the group's own plans, placed by area. Nara and Kizu Market are dropped (Kuromon replaces Kizu). Bookings kept: Osaka Tonkatsu (23), Christmas Eve dinner (24), Kitan Hibiki (26).
+
+#### ✏️ Wed 23 Dec: SHINSAIBASHI · HORIE · AMERIKAMURA
+| Time | Stop |
+|---|---|
+| 9:30–10:30 | 🟩 Breakfast, relaxed start |
+| 11:00–12:30 | 🟦 Shinsaibashi-suji shopping arcade |
+| 12:30–13:30 | Lunch: **Hitomukashi** rice bowl (Namba, queue) or **Hashimoto Ya** curry 4.05 (Nagahoribashi, Mon–Thu only) |
+| 13:30–15:00 | 🟦 Horie / Orange Street: boutiques + cafés |
+| 15:00–16:00 | 🟦 Amerikamura (if keen) |
+| 16:00–17:30 | 🟩 Free time, or optional Den Den Town |
+| 17:30–18:30 | Dotonbori: the Glico sign at blue hour |
+| 18:30 | **Osaka Tonkatsu** (12 seats, cash; 2 rounds). Backup: Yakiniku Pomuru 3.73 |
+| 20:00+ | 🟦 Explore at your own pace |
+
+#### ✏️ Thu 24 Dec: KATSUOJI + MINOH, then Christmas Eve in Umeda
 | Time | Stop | Transit |
 |---|---|---|
-| to 10:30 | 🟩 **Sleep in.** You landed at about 10pm | — |
-| 11:00 | **Hitomukashi** rice bowl (queue from 10:45, no bookings, seated in rounds) | Yotsubashi Line → Namba, 4 min |
-| 12:00–15:00 | 🟦 **Free explore: Amerikamura thrifting** (Triangle Park, Big Step, vintage shops). Split up; meet at 15:00 | Walk 10 min |
-| 15:00–16:30 | 🟩 **Cooldown:** back to the stay (2 stops) for a nap or shower | Yotsubashi Line |
-| 17:00 | **Dotonbori**, the Glico sign at blue hour (16:50) + street food | 2 stops |
-| 18:30 | **Osaka Tonkatsu** (12 seats, cash; 2 rounds). Backup: Yakiniku Pomuru 3.73 | Walk |
-| 20:00+ | 🟦 *Optional:* Hozenji Yokocho → Ura-Namba bars, or an early night | Walk |
+| 8:30–9:00 | Breakfast + leave | — |
+| 9:00–9:45 | | **Midosuji Line runs straight through to Minoh-Kayano (~40 min)**, then taxi to Katsuoji (~15 min, 3 cars) |
+| 9:45–11:30 | **Katsuoji** (the daruma temple; entry fee; ❓ check winter hours) | — |
+| 11:30–12:00 | | Taxi → Minoh-koen / Hankyu Minoo Stn (~20 min) |
+| 12:00–13:00 | Lunch in Minoh + **momiji tempura** (fried maple leaves, the local snack) | Walk |
+| 13:00–15:00 | **Minoh Park trail → Minoh Waterfall** (2.8 km each way, ~40 min walk, gentle) | Walk |
+| 15:00–16:00 | 🟦 Minoh town + snacks / foot bath | Walk |
+| 16:00–16:45 | | Hankyu Minoo Line → Umeda (~30 min) |
+| 16:45–18:00 | 🟩 Cooldown: Umeda café (LUCUA / Grand Front) | — |
+| 18:00 | 🔒⚠️ **Christmas Eve dinner for 9. Book now.** E.g. Yoshoku Izumi 4.00 (Oebashi) | 1 stop |
+| 20:00+ | 🟦 Optional: Nakanoshima + Midosuji illuminations | Walk |
 
-#### ✏️ Thu 24 Dec: KITA EASY DAY + Christmas Eve (USJ removed)
-| Time | Stop | Transit |
-|---|---|---|
-| to 10:00 | 🟩 **Slow morning, no alarm** | — |
-| 10:30 | **Onigiri Gorichan** (queue) | Subway → Nakazakicho |
-| 11:30–13:30 | 🟦 **Free explore: Nakazakicho** café lanes + vintage | Walk |
-| 13:30 | **Mugi to Mensuke** ramen (Tabelog 3.92, Top 100; closed Tue) | Walk 10 min to Nakatsu |
-| 14:30–16:00 | 🟩 **Cooldown:** LUCUA / Grand Front café, or back to the stay | Walk |
-| 16:00–17:30 | **Umeda Sky Floating Garden** at sunset (16:53) + German Christmas market at its base | Walk |
-| 18:00 | 🔒⚠️ **Christmas Eve dinner for 9. Book now** (date-night demand). Pick: **Yoshoku Izumi** 4.00, Oebashi, about ¥8–10k | 1 stop |
-| 20:00+ | 🟦 *Optional:* Nakanoshima + Midosuji illuminations walk | Walk |
+The plan you sent had Katsuoji at 9:00, but it's about 1 hr from Hanazono-cho, so the times are shifted.
 
-#### ✏️ Fri 25 Dec: CASTLE + KYOBASHI
-| Time | Stop | Transit |
-|---|---|---|
-| 08:00–09:30 | **Kizu Market breakfast** | Walk 15 min |
-| 10:00–12:30 | **Osaka Castle + Main Tower** (last chance: it closes 28 Dec – 1 Jan) | Subway → Tanimachi 4-chome |
-| 12:30 | Lunch at **Jo-Terrace** by the castle | Walk |
-| 14:00–16:30 | 🟩 **Cooldown / free:** rest, laundry, or Shinsaibashi shopping on your own | — |
-| 17:30 | **Tachi Zushi Maguro Ittetsu** standing sushi (2 groups). Backup: Kyoshoran yakiniku 3.91 | JR Loop → Kyobashi |
-| 19:00+ | 🟦 *Optional:* Kyobashi izakaya alleys | Walk |
+#### ✏️ Fri 25 Dec: OSAKA CASTLE + UMEDA
+| Time | Stop |
+|---|---|
+| 9:30 | 🟩 Slow morning + breakfast |
+| 10:00–11:45 | **Osaka Castle + grounds** (last chance: closed 28 Dec – 1 Jan) |
+| 12:00–13:15 | Sit-down lunch, Umeda: **Mugi to Mensuke** 3.92 (Top 100, Nakatsu) or **BOTANI curry** 3.81 (by the station) |
+| 13:15–14:30 | 🟦 Grand Front Osaka |
+| 14:30–15:30 | 🟦 Osaka Station City / Umeda |
+| 15:30–16:15 | 🟦 Optional Nakazakicho (Onigiri Gorichan may be sold out by then) |
+| 16:30–17:45 | **Umeda Sky** at sunset (16:53) + **Christmas market, last day** |
+| 17:45–18:45 | 🟩 Cooldown |
+| 18:45 | Dinner in Umeda |
+| 20:15+ | 🟦 Optional **Round1 Umeda** (arcade, karaoke, bowling) |
 
-#### ✏️ Sat 26 Dec: NARA + Shinsekai night (no 6:30 start)
-- 08:30 **Kintetsu Namba → Nara** (40 min, ¥680). 09:30 **Todai-ji** → deer park → **Kasuga Taisha**.
-- 12:00 lunch at **Gen** soba (4.01) or **Izumo Soba Dandan** (3.72). 🟦 Then free time in the Naramachi lanes.
-- 14:30 back. 🟩 **15:30–17:00 cooldown:** confirm tonight's bed and pack for Kyoto.
-- 17:00 **Shinsekai** (a kushikatsu snack) → **18:30 KITAN HIBIKI** steak (book). 🟦 *Optional:* Namba night out.
+#### ✏️ Sat 26 Dec: KUROMON · NAMBA · SHINSEKAI
+| Time | Stop |
+|---|---|
+| 9:30–10:30 | **Kuromon Ichiba** breakfast + street food (tourist prices: check before ordering) |
+| 10:45–11:15 | **Namba Yasaka Shrine** (the giant lion-head stage) |
+| 11:30–12:45 | Sit-down lunch around Namba |
+| 13:00–14:30 | 🟦 Dotonbori: explore, photos, shopping |
+| 14:30–15:30 | 🟦 Amerikamura |
+| 15:30–16:30 | 🟩 **Cooldown at the stay** (2 stops). ⚠️ Confirm tonight's bed; pack for Kyoto |
+| 16:45–18:00 | **Tsutenkaku + Shinsekai** (kushikatsu snack, or Niji no Hotoke curry 3.81) |
+| 18:30 | 🔒 **KITAN HIBIKI** steak, Namba (booked) |
+| 20:30+ | 🟦 Optional **Round1 Sennichimae** (Namba) / Ura-Namba |
 
 ### KYOTO, 9 people. Base: Excellence Inn Nishihonganji (10 min walk to Kyoto Stn)
 JR Kyoto Station is the hub. Fushimi Inari is 5 min away (JR Nara Line), Arashiyama 15 min (JR Sagano Line). Kawaramachi/Gion: 10 min by Karasuma subway + Hankyu, or taxi about ¥1,500 per car.
